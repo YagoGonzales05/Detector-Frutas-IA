@@ -1,18 +1,11 @@
 
 from flask import Flask, render_template, request, jsonify
-import os
-from werkzeug.utils import secure_filename
 
-from fruitscan import analizar_fruta
+from fruitscan import analizar_fruta, clases_identificacion
 
 app = Flask(__name__)
 
-UPLOAD_FOLDER = "/tmp" if os.environ.get("VERCEL") else "uploads"
 ALLOWED_EXTENSIONS = {"png", "jpg", "jpeg", "webp"}
-
-app.config["UPLOAD_FOLDER"] = UPLOAD_FOLDER
-
-os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 
 
 def archivo_permitido(nombre):
@@ -24,7 +17,7 @@ def archivo_permitido(nombre):
 
 @app.route("/")
 def inicio():
-    return render_template("index.html")
+    return render_template("index.html", catalogo=sorted(clases_identificacion))
 
 
 @app.route("/analizar", methods=["POST"])
@@ -41,21 +34,11 @@ def analizar():
     if not archivo_permitido(archivo.filename):
         return jsonify({"error": "Formato de imagen no permitido"}), 400
 
-    nombre = secure_filename(archivo.filename)
-    ruta = os.path.join(app.config["UPLOAD_FOLDER"], nombre)
-
-    archivo.save(ruta)
-
     try:
-        resultado = analizar_fruta(ruta, mostrar=False)
+        resultado = analizar_fruta(archivo.stream, mostrar=False)
         return jsonify(resultado)
-
-    except Exception as error:
-        return jsonify({"error": str(error)}), 500
-
-    finally:
-        if os.path.exists(ruta):
-            os.remove(ruta)
+    except ValueError as error:
+        return jsonify({"error": str(error)}), 400
 
 
 if __name__ == "__main__":

@@ -38,6 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const lector = new FileReader();
 
         lector.onload = (evento) => {
+            if (imagenSeleccionada !== archivo) return;
             previewImagen.src = evento.target.result;
             previewImagen.hidden = false;
             uploadContent.hidden = true;
@@ -78,6 +79,7 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
         }
 
+        const archivoEnviado = imagenSeleccionada;
         const datos = new FormData();
         datos.append("imagen", imagenSeleccionada);
 
@@ -92,6 +94,8 @@ document.addEventListener("DOMContentLoaded", () => {
             });
 
             const resultado = await respuesta.json();
+
+            if (archivoEnviado !== imagenSeleccionada) return;
 
             if (!respuesta.ok) {
                 throw new Error(resultado.error || "No se pudo analizar la imagen.");
@@ -125,6 +129,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         } catch (error) {
 
+            if (archivoEnviado !== imagenSeleccionada) return;
             alert("Error al analizar: " + error.message);
 
         } finally {

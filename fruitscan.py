@@ -1,8 +1,8 @@
 
-import os
 import sys
 import json
-import cv2
+from pathlib import Path
+from PIL import Image, ImageOps, UnidentifiedImageError
 import numpy as np
 import tensorflow as tf
 
@@ -12,6 +12,7 @@ from tensorflow.keras.applications.mobilenet_v2 import preprocess_input
 # CONFIGURACION
 # =====================================
 
+BASE_DIR = Path(__file__).resolve().parent
 IMG_SIZE = (100, 100)
 
 # =====================================
@@ -21,21 +22,21 @@ IMG_SIZE = (100, 100)
 print("Cargando FruitScan AI...")
 
 modelo_identificacion = tf.keras.models.load_model(
-    "modelo_identificacion.keras"
+    BASE_DIR / "modelo_identificacion.keras", compile=False
 )
 
 modelo_estado = tf.keras.models.load_model(
-    "modelo_estado.keras"
+    BASE_DIR / "modelo_estado.keras", compile=False
 )
 
 # =====================================
 # CARGAR CLASES
 # =====================================
 
-with open("clases_identificacion.json", "r", encoding="utf-8") as f:
+with open(BASE_DIR / "clases_identificacion.json", "r", encoding="utf-8") as f:
     clases_identificacion = json.load(f)
 
-with open("clases_estado.json", "r", encoding="utf-8") as f:
+with open(BASE_DIR / "clases_estado.json", "r", encoding="utf-8") as f:
     clases_estado = json.load(f)
 
 # Invertir diccionarios
@@ -55,18 +56,15 @@ id_a_estado = {
 
 def preparar_imagen(ruta):
 
-    if not os.path.exists(ruta):
-        raise FileNotFoundError(f"No existe la imagen: {ruta}")
+    try:
+        with Image.open(ruta) as original:
+            rgb = ImageOps.exif_transpose(original).convert("RGB")
+            # El generador de entrenamiento usa interpolación nearest por defecto.
+            imagen = np.asarray(rgb.resize(IMG_SIZE, Image.Resampling.NEAREST),
+                                dtype=np.float32)
+    except (UnidentifiedImageError, OSError) as exc:
+        raise ValueError("No se pudo leer la imagen. Prueba con otra foto.") from exc
 
-    imagen = cv2.imread(ruta)
-
-    if imagen is None:
-        raise ValueError("No se pudo leer la imagen.")
-
-    imagen = cv2.cvtColor(imagen, cv2.COLOR_BGR2RGB)
-    imagen = cv2.resize(imagen, IMG_SIZE)
-
-    imagen = np.array(imagen, dtype=np.float32)
     imagen = preprocess_input(imagen)
     imagen = np.expand_dims(imagen, axis=0)
 

@@ -1,4 +1,5 @@
 
+import argparse
 import json
 from pathlib import Path
 
@@ -18,8 +19,12 @@ IMAGE_SIZE = (100, 100)
 BATCH_SIZE = 8
 EPOCHS = 5
 
-TRAIN_DIR = Path("fruits360/Training")
-TEST_DIR = Path("fruits360/Test")
+parser = argparse.ArgumentParser(description="Entrena la identificación de frutas.")
+parser.add_argument("--datos", type=Path, default=Path(__file__).resolve().parent / "fruits360",
+                    help="Carpeta de Fruits-360 que contiene Training y Test.")
+datos = parser.parse_args().datos
+TRAIN_DIR = datos / "Training"
+TEST_DIR = datos / "Test"
 
 # ==========================================
 # 2. VERIFICAR CARPETAS
