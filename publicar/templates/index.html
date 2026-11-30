@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#183e30"><title>FruitScan · Analizador de frutas</title>
+<style>{% raw %}
+:root{--ink:#173c2e;--line:#ced8c8;--paper:#f6f7ef;--green:#c5ef83;--mute:#506455}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Segoe UI",Arial,sans-serif}main,footer{max-width:1220px;margin:auto;padding-inline:clamp(18px,4vw,56px)}header{display:flex;align-items:center;justify-content:space-between;height:76px;border-bottom:1px solid var(--line)}.brand{font-size:27px;font-weight:750;letter-spacing:-1.5px}.brand b{background:var(--ink);color:var(--green);border-radius:8px;padding:1px 7px;font-size:15px;vertical-align:middle;letter-spacing:0}a{color:inherit}nav{display:flex;gap:24px}nav a{text-decoration:none;font-weight:600;font-size:14px}a:hover,summary:hover{text-decoration:underline}main{padding-block:32px}.work{margin:32px 0 0;display:grid;grid-template-columns:1.12fr 1fr;gap:18px}.card,details{background:#fffefa;border:1px solid var(--line);border-radius:19px;padding:clamp(18px,2.5vw,32px)}h2{font-size:24px;letter-spacing:-1px;margin:0 0 16px}.drop{position:relative;display:grid;place-items:center;min-height:163px;border:1.5px dashed #92a58d;border-radius:12px;background:#f3f6ed;text-align:center;cursor:pointer}.drop:hover,.drop.over,.drop:focus-within{background:#e8f1dc;outline:2px solid #527746}.drop input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.drop img{width:100%;height:155px;object-fit:contain}.uploadmark{display:block;font-size:29px}.hint,small{display:block;color:var(--mute);font-size:14px}.action{width:100%;background:var(--ink);color:white;border:0;border-radius:10px;font:650 16px "Segoe UI",sans-serif;cursor:pointer;padding:14px;margin-top:12px}.action:disabled{background:#d8dfd2;color:#4c5b4e;cursor:default}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #da922e;outline-offset:3px}#filename{overflow-wrap:anywhere;margin-top:6px}.empty{min-height:150px;display:grid;align-content:center;color:var(--mute);border-top:1px solid var(--line)}.empty p{margin:4px 0}.reading{border-top:1px solid var(--line);padding:10px 0}.reading strong{font:normal 31px/1.2 Georgia,serif}.row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.score{font-size:14px}meter{display:block;width:100%;height:10px;accent-color:#488055}.note{color:var(--mute);font-size:12px;margin:10px 0 0}details{margin-top:18px}summary{cursor:pointer;font-weight:650}.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}.tags span{padding:4px 12px;background:#edf2e5;border-radius:20px;font-size:14px}footer{padding-block:16px 30px;color:var(--mute);font-size:13px}#error{color:#902e22;margin:8px 0}.hero,.work,details{scroll-margin:16px}@media(max-width:760px){header{height:60px}.work{grid-template-columns:1fr}.hero{gap:24px}.sample img{max-width:83px}.work{margin-top:16px}nav{gap:12px}main{padding-block:18px}}
+
+.portada{--bg:#080f0c;--green:#a7ed69;--white:#f1f7ef;--muted:#89998e;--line:rgba(190,220,190,.12);color:var(--white);background:var(--bg);font-family:"DM Sans","Segoe UI",sans-serif}
+@scope (.portada){
+*{margin:0;padding:0;box-sizing:border-box}
+a{text-decoration:none;color:inherit}
+header{max-width:none;margin:0} .hero{border-radius:0} .hero h1 br{display:initial}
+/* NAVIGATION */
+
+.navbar {
+    height: 82px;
+    padding: 0 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+    z-index: 5;
+    background: rgba(8, 15, 12, 0.9);
+    backdrop-filter: blur(15px);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.brand-symbol {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: var(--green);
+    color: var(--bg);
+    font-size: 20px;
+}
+
+.brand-symbol span {
+    color: #3b773d;
+}
+
+.brand-accent {
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #a6b3a9;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.system-status,
+.lab-indicator {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #b4c4b7;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--green);
+    box-shadow: 0 0 12px var(--green);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    padding: 85px 12% 95px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 35px;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 80% 45%, rgba(83, 157, 75, 0.14), transparent 35%),
+        linear-gradient(135deg, #0b1710, #080f0c 70%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-tag {
+    display: inline-flex;
+    gap: 9px;
+    align-items: center;
+    padding: 9px 13px;
+    border: 1px solid rgba(167, 237, 105, 0.2);
+    border-radius: 5px;
+    color: var(--green);
+    background: rgba(167, 237, 105, 0.06);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.hero h1 {
+    margin-top: 29px;
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(52px, 6vw, 78px);
+    line-height: 0.99;
+    letter-spacing: -3.5px;
+    font-weight: 700;
+}
+
+.hero h1 span,
+.section-intro h2 span {
+    color: var(--green);
+}
+
+.hero-content > p {
+    max-width: 450px;
+    margin-top: 24px;
+    color: #a1afa4;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.hero-button {
+    width: fit-content;
+    margin-top: 32px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    background: var(--green);
+    color: #10200f;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 800;
+    transition: 0.25s;
+}
+
+.hero-button:hover {
+    background: #c4ff8e;
+    transform: translateY(-3px);
+}
+
+.hero-button span {
+    font-size: 17px;
+}
+
+.hero-stats {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    margin-top: 55px;
+}
+
+.hero-stats div:not(.stat-separator) {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.hero-stats strong {
+    font-family: 'Outfit', sans-serif;
+    font-size: 24px;
+    color: var(--green);
+}
+
+.hero-stats span {
+    font-size: 9px;
+    color: #87978b;
+}
+
+.stat-separator {
+    height: 35px;
+    width: 1px;
+    background: var(--line);
+}
+
+/* HERO VISUAL */
+
+.hero-visual {
+    height: 400px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.visual-core {
+    width: 220px;
+    height: 220px;
+    border: 1px solid rgba(167, 237, 105, 0.5);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 0 70px rgba(167, 237, 105, 0.12),
+                inset 0 0 50px rgba(167, 237, 105, 0.08);
+    background: radial-gradient(circle, rgba(167, 237, 105, 0.13), transparent 70%);
+    animation: float 5s ease-in-out infinite;
+}
+
+.core-inner {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg, #203d26, #101b15);
+    font-size: 72px;
+    box-shadow: 0 0 35px rgba(167, 237, 105, 0.12);
+}
+
+.visual-orbit {
+    position: absolute;
+    border: 1px solid rgba(167, 237, 105, 0.17);
+    border-radius: 50%;
+}
+
+.orbit-one {
+    width: 320px;
+    height: 320px;
+}
+
+.orbit-two {
+    width: 390px;
+    height: 390px;
+    border-style: dashed;
+    animation: rotate 35s linear infinite;
+}
+
+.floating-card {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px;
+    border: 1px solid rgba(167, 237, 105, 0.2);
+    border-radius: 9px;
+    background: rgba(16, 27, 21, 0.92);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    font-size: 8px;
+    letter-spacing: 1px;
+    color: #aab9ad;
+}
+
+.card-top {
+    top: 40px;
+    right: -15px;
+}
+
+.card-top strong {
+    color: var(--green);
+}
+
+.mini-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+}
+
+.card-bottom {
+    left: -5px;
+    bottom: 50px;
+}
+
+.card-bottom > span {
+    font-size: 22px;
+    color: var(--green);
+}
+
+.card-bottom div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.card-bottom strong {
+    color: white;
+    font-size: 10px;
+    letter-spacing: 0;
+}
+
+.card-bottom small {
+    color: var(--muted);
+    font-size: 8px;
+    letter-spacing: 0;
+}
+
+.visual-caption {
+    position: absolute;
+    bottom: 5px;
+    color: #607164;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+@keyframes rotate {
+    to { transform: rotate(360deg); }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .hero {
+        padding-left: 8%;
+        padding-right: 8%;
+    }
+
+    .navbar {
+        padding: 0 6%;
+    }
+
+    .scanner-section,
+    .technology-section {
+        width: 88%;
+    }
+
+    .hero-visual {
+        transform: scale(0.85);
+    }
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        height: 72px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 8% 55px;
+    }
+
+    .hero h1 {
+        font-size: 57px;
+    }
+
+    .hero-visual {
+        height: 330px;
+        transform: scale(0.82);
+        margin-top: 5px;
+    }
+
+    .hero-stats {
+        gap: 14px;
+    }
+
+    .hero-stats strong {
+        font-size: 20px;
+    }
+
+    .hero-stats span {
+        font-size: 8px;
+    }
+
+    .scanner-section,
+    .technology-section {
+        width: 90%;
+        margin-top: 75px;
+    }
+
+    .section-intro {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .technology-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tech-card p {
+        min-height: auto;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 6%;
+    }
+}
+
+@media (max-width: 400px) {
+    .system-status {
+        font-size: 7px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-stats {
+        gap: 9px;
+    }
+
+    .hero-stats strong {
+        font-size: 18px;
+    }
+
+    .hero-visual {
+        margin-left: -15px;
+    }
+
+    .panel {
+        padding: 19px;
+    }
+}
+
+@media(max-width:700px){.nav-links{display:flex;gap:14px}.system-status{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+}/* SECTIONS */
+
+.scanner-section,
+.technology-section {
+    width: min(1120px, 84%);
+    margin: 105px auto 0;
+}
+
+.section-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.section-kicker {
+    color: var(--green);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-intro h2 {
+    margin-top: 13px;
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(29px, 4vw, 42px);
+    letter-spacing: -1.5px;
+}
+
+.section-intro p {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* TECHNOLOGY */
+
+.technology-section {
+    margin-bottom: 110px;
+}
+
+.technology-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+}
+
+.tech-card {
+    position: relative;
+    padding: 26px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: linear-gradient(145deg, #132019, #0e1712);
+    transition: 0.25s;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(167, 237, 105, 0.4);
+}
+
+.tech-icon {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: rgba(167, 237, 105, 0.09);
+    color: var(--green);
+    font-size: 24px;
+}
+
+.tech-index {
+    display: block;
+    margin-top: 24px;
+    color: var(--green);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+}
+
+.tech-card h3 {
+    margin-top: 10px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 19px;
+}
+
+.tech-card p {
+    min-height: 65px;
+    margin-top: 11px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.tech-footer {
+    display: block;
+    margin-top: 22px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    color: #9eaf9f;
+    font-size: 9px;
+}
+
+
+body[data-vista="inicio"],body[data-vista="tecnologia"]{background:#080f0c}
+body[data-vista="inicio"] .hero{min-height:calc(100svh - 82px)}
+.portada .nav-links a[aria-current="page"]{color:#b5f479;border-bottom:2px solid #a7ed69;padding-block:6px}
+#tecnologia{--green:#a7ed69;--surface:#101b15;--line:#293d30;--muted:#a3b3a8;color:#f1f7ef;background:#080f0c;width:min(82%,1150px);margin:0 auto;padding:clamp(45px,8vw,110px) 0}
+#tecnologia h2 span{color:#a7ed69}#tecnologia .tech-card{min-width:0}#tecnologia .section-intro p,#tecnologia .tech-card p{color:#aebdb2}
+#vista-analizador h1{font-size:clamp(30px,4vw,46px);letter-spacing:-.05em;margin:0}.work{margin-top:16px}
+@media(max-width:700px){#tecnologia{width:90%}.technology-grid{grid-template-columns:1fr}.navbar .system-status{display:none}.portada .nav-links{gap:10px}.portada .navbar{padding-inline:12px}.portada .brand{gap:4px;font-size:19px}}
+{% endraw %}</style></head><body data-vista="inicio">
+<div class="portada"><header class="navbar">
+        <a href="#inicio" class="brand">
+            <span class="brand-symbol">F<span>✳</span></span>
+            <span>FruitScan<span class="brand-accent">.AI</span></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Secciones de FruitScan">
+            <a href="#inicio">Inicio</a>
+            <a href="#analizador">Analizador</a>
+            <a href="#tecnologia">Tecnología</a>
+        </nav>
+
+        <div class="system-status">
+            <span class="status-dot"></span>
+            SISTEMA ACTIVO
+        </div>
+    </header><section class="hero" id="inicio">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <span>✦</span> COMPUTER VISION TECHNOLOGY
+                </div>
+
+                <h1>
+                    La inteligencia<br>
+                    detrás de tus<br>
+                    <span>alimentos.</span>
+                </h1>
+
+                <p>
+                    Descubre qué alimento tienes delante y conoce su estado
+                    visual mediante modelos de inteligencia artificial.
+                </p>
+
+                <a href="#analizador" class="hero-button">
+                    Explorar analizador <span>↗</span>
+                </a>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>02</strong>
+                        <span>Modelos de IA</span>
+                    </div>
+                    <div class="stat-separator"></div>
+                    <div>
+                        <strong>03</strong>
+                        <span>Estados visuales</span>
+                    </div>
+                    <div class="stat-separator"></div>
+                    <div>
+                        <strong>AI</strong>
+                        <span>Visión artificial</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+                <div class="visual-core">
+                    <div class="core-inner">🍃</div>
+                </div>
+                <div class="floating-card card-top">
+                    <span class="mini-dot"></span>
+                    VISUAL RECOGNITION
+                    <strong>ACTIVE</strong>
+                </div>
+                <div class="floating-card card-bottom">
+                    <span>✦</span>
+                    <div>
+                        <strong>Fruit Intelligence</strong>
+                        <small>Powered by deep learning</small>
+                    </div>
+                </div>
+                <div class="visual-caption">01 / INTELLIGENT FOOD SYSTEM</div>
+            </div>
+        </section></div><main id="vista-analizador" hidden><h1 id="analizador">Analizador</h1><section class="work"><div class="card"><h2>Fotografía</h2><label class="drop" id="drop"><span id="placeholder"><span class="uploadmark" aria-hidden="true">↑</span><strong>Elige o arrastra una foto</strong><small>JPG, PNG o WEBP</small></span><img id="preview" hidden alt="Fotografía seleccionada"><input id="file" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Elegir o cambiar fotografía"></label><small id="filename"></small><button id="run" class="action" disabled>Analizar fotografía</button><p id="error" role="alert" hidden></p></div>
+<div class="card" aria-live="polite"><h2>Resultado</h2><div class="empty" id="empty"><strong id="status">Esperando una fotografía</strong><p>Verás la fruta identificada y su estado visual.</p></div><div id="readings" hidden><div class="reading"><small>Fruta identificada</small><div class="row"><strong id="fruta"></strong><span class="score" id="frutaScore"></span></div><meter id="frutaMeter" aria-label="Confianza: Fruta identificada" min="0" max="100"></meter></div><div class="reading"><small>Estado visual</small><div class="row"><strong id="estado"></strong><span class="score" id="estadoScore"></span></div><meter id="estadoMeter" aria-label="Confianza: Estado visual" min="0" max="100"></meter></div><p class="note">La confianza indica la puntuación de cada modelo. Una fruta fuera del catálogo también puede recibir una etiqueta. El estado describe su apariencia.</p></div></div></section>
+<details id="catalogo"><summary>Catálogo · {{ catalogo | length }} alimentos</summary><div class="tags">{% for fruta in catalogo %}<span>{{ fruta }}</span>{% endfor %}</div></details></main><section class="technology-section" id="tecnologia" hidden>
+            <div class="section-intro">
+                <div>
+                    <span class="section-kicker">02 — OUR TECHNOLOGY</span>
+                    <h2>Dos modelos. <span>Una solución.</span></h2>
+                    <p>Un sistema de visión artificial que combina dos tareas independientes.</p>
+                </div>
+            </div>
+
+            <div class="technology-grid">
+                <article class="tech-card">
+                    <div class="tech-icon">◈</div>
+                    <span class="tech-index">MODEL 01</span>
+                    <h3>Identificación</h3>
+                    <p>Identifica el tipo de alimento con un clasificador entrenado sobre características de MobileNetV2.</p>
+                    <span class="tech-footer">MobileNetV2 · Fruits-360</span>
+                </article>
+
+                <article class="tech-card">
+                    <div class="tech-icon">⌬</div>
+                    <span class="tech-index">MODEL 02</span>
+                    <h3>Estado visual</h3>
+                    <p>Evalúa la apariencia del alimento y lo clasifica en tres categorías visuales.</p>
+                    <span class="tech-footer">Deep Learning · Custom Dataset</span>
+                </article>
+
+                <article class="tech-card">
+                    <div class="tech-icon">⌘</div>
+                    <span class="tech-index">SYSTEM 03</span>
+                    <h3>Integración inteligente</h3>
+                    <p>Conecta los modelos con una interfaz web para presentar los resultados.</p>
+                    <span class="tech-footer">Python · Flask · JavaScript</span>
+                </article>
+            </div>
+        </section><footer id="pie" hidden>FruitScan · Proyecto de Ingeniería Física · UNI</footer>
+<script>
+const el=id=>document.getElementById(id);
+let current=null, previewURL=null, version=0;
+function error(message){el('error').textContent=message;el('error').hidden=!message}
+function selectPhoto(file){
+ if(!file || !/\.(jpe?g|png|webp)$/i.test(file.name)){error('Elige una imagen JPG, PNG o WEBP.');return false}
+ version++;current=file;error('');if(previewURL)URL.revokeObjectURL(previewURL);
+ previewURL=URL.createObjectURL(file);el('preview').src=previewURL;el('preview').hidden=false;el('placeholder').hidden=true;
+ el('filename').textContent=file.name+' · Pulsa la foto para cambiarla.';el('readings').hidden=true;el('empty').hidden=false;el('status').textContent='Fotografía lista';el('run').disabled=false;el('run').textContent='Analizar fotografía';return true
+}
+async function analyze(){
+ if(!current)return;
+ const token=++version, data=new FormData();data.append('imagen',current);
+ el('run').disabled=true;el('run').textContent='Analizando…';el('status').textContent='Analizando la fotografía…';el('empty').hidden=false;el('readings').hidden=true;error('');
+ try{
+  const response=await fetch('/analizar',{method:'POST',body:data});const result=await response.json();
+  if(token!==version)return;if(!response.ok)throw Error(result.error || 'No se pudo analizar la imagen.');
+  for(const key of ['fruta','estado']){
+   const score=result['confianza_'+key];el(key).textContent=result[key]==='Recien'?'Recién':result[key];el(key+'Score').textContent=score.toLocaleString('es-PE')+' %';el(key+'Meter').value=score;
+  }
+  el('empty').hidden=true;el('readings').hidden=false;
+ }catch(e){if(token===version){error(e.message);el('status').textContent='Análisis pendiente'}}
+ finally{if(token===version){el('run').disabled=false;el('run').textContent='Analizar fotografía'}}
+}
+el('file').onchange=e=>{if(e.target.files.length)selectPhoto(e.target.files[0])};el('run').onclick=analyze;
+const drop=el('drop');drop.ondragover=e=>{e.preventDefault();drop.classList.add('over')};drop.ondragleave=()=>drop.classList.remove('over');drop.ondrop=e=>{e.preventDefault();drop.classList.remove('over');selectPhoto(e.dataTransfer.files[0])};
+const vistas={inicio:el('inicio'),analizador:el('vista-analizador'),tecnologia:el('tecnologia')};
+function mostrarVista(){
+ const destino=location.hash.slice(1);
+ const vista=destino==='catalogo'?'analizador':Object.hasOwn(vistas,destino)?destino:'inicio';
+ for(const [nombre,panel] of Object.entries(vistas))panel.hidden=nombre!==vista;
+ document.body.dataset.vista=vista;
+ el('pie').hidden=vista!=='analizador';
+ for(const enlace of document.querySelectorAll('.nav-links a')){
+  if(enlace.hash==='#'+vista)enlace.setAttribute('aria-current','page');
+  else enlace.removeAttribute('aria-current');
+ }
+ if(destino==='catalogo'){el('catalogo').open=true;el('catalogo').scrollIntoView()}
+ else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',mostrarVista);
+mostrarVista();
+</script></body></html>
