@@ -2,18 +2,15 @@
 import sys
 import json
 from pathlib import Path
-from PIL import Image, ImageOps, UnidentifiedImageError
-import numpy as np
 import tensorflow as tf
 
-from tensorflow.keras.applications.mobilenet_v2 import preprocess_input
+from analisis_visual import evaluar
 
 # =====================================
 # CONFIGURACION
 # =====================================
 
 BASE_DIR = Path(__file__).resolve().parent
-IMG_SIZE = (100, 100)
 
 # =====================================
 # CARGAR MODELOS
@@ -39,80 +36,19 @@ with open(BASE_DIR / "clases_identificacion.json", "r", encoding="utf-8") as f:
 with open(BASE_DIR / "clases_estado.json", "r", encoding="utf-8") as f:
     clases_estado = json.load(f)
 
-# Invertir diccionarios
-id_a_fruta = {
-    int(indice): nombre
-    for nombre, indice in clases_identificacion.items()
-}
 
-id_a_estado = {
-    int(indice): nombre
-    for nombre, indice in clases_estado.items()
-}
-
-# =====================================
-# PREPARAR IMAGEN
-# =====================================
-
-def preparar_imagen(ruta):
-
-    try:
-        with Image.open(ruta) as original:
-            rgb = ImageOps.exif_transpose(original).convert("RGB")
-            # El generador de entrenamiento usa interpolación nearest por defecto.
-            imagen = np.asarray(rgb.resize(IMG_SIZE, Image.Resampling.NEAREST),
-                                dtype=np.float32)
-    except (UnidentifiedImageError, OSError) as exc:
-        raise ValueError("No se pudo leer la imagen. Prueba con otra foto.") from exc
-
-    imagen = preprocess_input(imagen)
-    imagen = np.expand_dims(imagen, axis=0)
-
-    return imagen
-
-# =====================================
-# ANALISIS COMPLETO
-# =====================================
+extractor = tf.keras.Model(modelo_identificacion.inputs[0],
+                           modelo_identificacion.get_layer("global_average_pooling2d").output)
 
 
 def analizar_fruta(ruta, mostrar=True):
-
-    imagen = preparar_imagen(ruta)
-
-    # Identificacion
-    pred_fruta = modelo_identificacion.predict(imagen, verbose=0)[0]
-
-    indice_fruta = int(np.argmax(pred_fruta))
-    fruta = id_a_fruta[indice_fruta]
-    confianza_fruta = float(pred_fruta[indice_fruta]) * 100
-
-    # Estado visual
-    pred_estado = modelo_estado.predict(imagen, verbose=0)[0]
-
-    indice_estado = int(np.argmax(pred_estado))
-    estado = id_a_estado[indice_estado]
-    confianza_estado = float(pred_estado[indice_estado]) * 100
-
-    resultado = {
-        "fruta": fruta,
-        "confianza_fruta": round(confianza_fruta, 2),
-        "estado": estado,
-        "confianza_estado": round(confianza_estado, 2)
-    }
-
+    resultado = evaluar(ruta, lambda x: modelo_identificacion(x, training=False),
+                        clases_identificacion, lambda x: modelo_estado(x, training=False),
+                        clases_estado, lambda x: extractor(x, training=False))
     if mostrar:
-        print("\n========== FRUITSCAN AI ==========")
-        print(f"Alimento identificado: {fruta}")
-        print(f"Puntuacion: {confianza_fruta:.2f}%")
-        print(f"Estado visual: {estado}")
-        print(f"Puntuacion: {confianza_estado:.2f}%")
-        print("==================================")
-
+        print(json.dumps(resultado, ensure_ascii=False, indent=2))
     return resultado
 
-# =====================================
-# EJECUCION
-# =====================================
 
 if __name__ == "__main__":
 

@@ -1,1 +1,3 @@
 ﻿Ejemplo: crea mis_frutas/Training/Lúcuma y coloca allí fotos distintas de lúcuma. Usa varios ejemplares, fondos y ángulos. En mis_frutas/Test/Lúcuma coloca otras fotos, reservadas para la prueba. Cierra FruitScan, ejecuta ENTRENAR_CON_MIS_FRUTAS.cmd y vuelve a abrir FruitScan. El entrenamiento conserva las categorías base y usa todas las carpetas de fotos propias. Conserva una copia del ZIP original.
+
+Para aprender una categoría de objetos ajenos al catálogo, usa el nombre exacto «Sin fruta» en Training y Test. Incluye objetos variados. Si el modelo reconoce esa categoría, la app omite el estado visual. Reserva fotos de otros objetos para medir errores después de entrenar.

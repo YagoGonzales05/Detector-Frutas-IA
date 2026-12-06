@@ -43,3 +43,12 @@ aciertos = int((np.argmax(salida(x_test).numpy(), axis=1) == y_test).sum())
 print(f"{len(clases)} clases, {len(y)} fotos de entrenamiento, {aciertos}/{len(y_test)} aciertos de prueba.", flush=True)
 ampliado.save(BASE / "modelo_identificacion.keras")
 (BASE / "clases_identificacion.json").write_text(json.dumps(dict(zip(clases, range(len(clases)))), ensure_ascii=False, indent=2), encoding="utf-8")
+
+# Mantener el filtro de catálogo alineado con los índices del nuevo identificador.
+with np.load(BASE / "banco_catalogo.npz") as anterior:
+    centro = anterior["centro"]
+    negativos = anterior["negativos"]
+referencias = x - centro
+referencias /= np.maximum(np.linalg.norm(referencias, axis=1, keepdims=True), 1e-8)
+np.savez_compressed(BASE / "banco_catalogo.npz", centro=centro, negativos=negativos,
+                    vectores=referencias.astype(np.float16), etiquetas=y)

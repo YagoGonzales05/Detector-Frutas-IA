@@ -4,8 +4,15 @@ from flask import Flask, render_template, request, jsonify
 from fruitscan import analizar_fruta, clases_identificacion
 
 app = Flask(__name__)
+app.config["MAX_CONTENT_LENGTH"] = 16 * 1024 * 1024
 
-ALLOWED_EXTENSIONS = {"png", "jpg", "jpeg", "webp"}
+
+@app.errorhandler(413)
+def imagen_grande(error):
+    return jsonify({"error": "La foto supera el límite de carga de 16 MB."}), 413
+
+
+ALLOWED_EXTENSIONS = {"png", "jpg", "jpeg", "webp", "gif"}
 
 
 def archivo_permitido(nombre):
@@ -17,7 +24,7 @@ def archivo_permitido(nombre):
 
 @app.route("/")
 def inicio():
-    return render_template("index.html", catalogo=sorted(clases_identificacion))
+    return render_template("index.html", catalogo=sorted(set(clases_identificacion) - {"Sin fruta"}))
 
 
 @app.route("/analizar", methods=["POST"])

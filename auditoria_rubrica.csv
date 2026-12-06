@@ -1,0 +1,175 @@
+archivo,uso,etiqueta_original,lectura_visual
+dataset/Leve/Image1973 (2).png,ajuste,Leve,Recien
+dataset/Podrido/Image311 (2).png,ajuste,Podrido,Ambigua
+dataset/Recien/Image47 (8).png,ajuste,Recien,Recien
+dataset/Podrido/Image133.png,ajuste,Podrido,Podrido
+dataset/Leve/Image469.png,ajuste,Leve,Podrido
+dataset/Leve/Image887.png,ajuste,Leve,Ambigua
+dataset/Leve/Image1773.png,ajuste,Leve,Ambigua
+dataset/Recien/Image37 (12).png,ajuste,Recien,Recien
+dataset/Leve/Image1347.png,ajuste,Leve,Ambigua
+dataset/Recien/Image99 (7).png,ajuste,Recien,Recien
+dataset/Leve/Image129.png,ajuste,Leve,Ambigua
+dataset/Recien/Image185 (8).png,ajuste,Recien,Recien
+dataset/Podrido/Image403 (3).png,ajuste,Podrido,Podrido
+dataset/Recien/Image69 (9).png,ajuste,Recien,Recien
+dataset/Leve/Image2859 (2).png,ajuste,Leve,Leve
+dataset/Podrido/Image307 (4).png,ajuste,Podrido,Podrido
+dataset/Podrido/Image1897.png,ajuste,Podrido,Podrido
+dataset/Leve/Image245.png,ajuste,Leve,Ambigua
+dataset/Podrido/Image3963.png,ajuste,Podrido,Podrido
+dataset/Podrido/Image871.png,ajuste,Podrido,Podrido
+dataset/Recien/Image153 (11).png,ajuste,Recien,Recien
+dataset/Podrido/Image1277 (2).png,ajuste,Podrido,Podrido
+dataset/Recien/Image135 (12).png,ajuste,Recien,Leve
+dataset/Podrido/Image1511.png,ajuste,Podrido,Podrido
+dataset/Recien/Image1437.png,ajuste,Recien,Recien
+dataset/Recien/Image171 (4).png,ajuste,Recien,Recien
+dataset/Leve/Image2907.png,ajuste,Leve,Leve
+dataset/Podrido/Image4299.png,ajuste,Podrido,Podrido
+dataset/Recien/Image353 (3).png,ajuste,Recien,Recien
+dataset/Leve/Image1757 (2).png,ajuste,Leve,Ambigua
+dataset/Recien/Image225.png,ajuste,Recien,Recien
+dataset/Podrido/Image95 (2).png,ajuste,Podrido,Podrido
+dataset/Recien/Image123 (3).png,ajuste,Recien,Recien
+dataset/Podrido/Image2681.png,ajuste,Podrido,Podrido
+dataset/Leve/Image603.png,ajuste,Leve,Leve
+dataset/Leve/Image159 (2).png,ajuste,Leve,Recien
+dataset/Leve/Image135.png,comprobacion,Leve,Ambigua
+dataset/Leve/Image165 (2).png,comprobacion,Leve,Recien
+dataset/Recien/Image139 (8).png,comprobacion,Recien,Recien
+dataset/Podrido/Image1235.png,comprobacion,Podrido,Podrido
+dataset/Leve/Image77.png,comprobacion,Leve,Ambigua
+dataset/Leve/Image225.png,comprobacion,Leve,Ambigua
+dataset/Leve/Image1741.png,comprobacion,Leve,Ambigua
+dataset/Podrido/Image1199.png,comprobacion,Podrido,Podrido
+dataset/Leve/Image61.png,comprobacion,Leve,Ambigua
+dataset/Recien/Image203 (2).png,comprobacion,Recien,Ambigua
+dataset/Leve/Image41 (2).png,comprobacion,Leve,Recien
+dataset/Leve/Image1991.png,comprobacion,Leve,Recien
+dataset/Recien/Image57 (2).png,comprobacion,Recien,Recien
+dataset/Podrido/Image241 (2).png,comprobacion,Podrido,Ambigua
+dataset/Podrido/Image2647.png,comprobacion,Podrido,Podrido
+dataset/Recien/Image53 (11).png,comprobacion,Recien,Recien
+dataset/Podrido/Image313.png,comprobacion,Podrido,Podrido
+dataset/Podrido/Image2655.png,comprobacion,Podrido,Podrido
+dataset/Podrido/Image2739.png,comprobacion,Podrido,Podrido
+dataset/Recien/Image23 (13).png,comprobacion,Recien,Recien
+dataset/Recien/Image23 (20).png,comprobacion,Recien,Leve
+dataset/Podrido/Image831.png,comprobacion,Podrido,Podrido
+dataset/Podrido/Image399 (2).png,comprobacion,Podrido,Ambigua
+dataset/Recien/Image25 (10).png,comprobacion,Recien,Recien
+dataset/Leve/Image2019.png,comprobacion,Leve,Recien
+dataset/Leve/Image1959 (2).png,comprobacion,Leve,Recien
+dataset/Recien/Image175 (2).png,comprobacion,Recien,Recien
+dataset/Podrido/Image1777.png,comprobacion,Podrido,Podrido
+dataset/Podrido/Image193.png,comprobacion,Podrido,Podrido
+dataset/Podrido/Image977.png,comprobacion,Podrido,Podrido
+dataset/Recien/Image13 (2).png,comprobacion,Recien,Recien
+dataset/Recien/Image73 (6).png,comprobacion,Recien,Leve
+dataset/Recien/Image141 (2).png,comprobacion,Recien,Recien
+dataset/Recien/Image187 (2).png,comprobacion,Recien,Recien
+dataset/Leve/Image1967 (2).png,comprobacion,Leve,Recien
+dataset/Leve/Image143.png,comprobacion,Leve,Ambigua
+muestra_fruits360/Training/Cherry Wax 2/r0_298_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Grape 1/r1_16_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Pitahaya Red 1/87_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Orange 5/r1_268_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple 14/r1_201_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Almonds 1/r0_249_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Orange 1/r_171_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple Red 2/187_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Blackberry 1/r0_13_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Pear Red 1/r2_3_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Limes 1/273_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherimoya 1/r0_204_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cactus fruit red 1/r1_85_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry Rainier 3/r2_200_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple Braeburn 1/r_296_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple Pink Lady 1/53_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Raspberry 5/r0_130_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Avocado Black 2/r1_116_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Banana Red 1/19_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Avocado 1/r_174_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple 13/r0_124_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Strawberry Wedge 1/r_26_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry 4/r1_196_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Pear 14/r2_142_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Physalis with Husk 1/r_292_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Peach Flat 1/r_265_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry Wax 1/r1_169_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Strawberry 2/r0_93_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Raspberry 2/r0_54_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Raspberry 1/r_153_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry Wax Black 1/r_302_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/BlackBerry 4/r0_205_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Mango 1/r_112_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Kiwi 3/r1_212_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Raspberry 6/r0_157_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cantaloupe 1/r_7_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Grape White 2/r_305_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple Golden 3/209_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Kiwi 1/171_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry Wax Red 1/r_192_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple 5/r1_176_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry Sour 1/r1_206_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Grape Blue 1/438_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple Red Yellow 1/222_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry 5/r0_97_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Grapefruit White 1/139_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cocos 1/r_198_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Grapefruit Pink 1/116_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Pineapple 1/r_236_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Grape White 1/118_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Physalis 1/207_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple 6/r1_73_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry 3/r1_296_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Grape White 4/79_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry Rainier 2/r1_125_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry Wax Yellow 1/r_241_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry Wax Red 2/r0_118_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Raspberry 3/r1_248_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Peach 2/273_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Pineapple Mini 1/r_110_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple 22/r0_302_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Pear Forelle 1/r_249_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple Granny Smith 1/212_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Blueberry 1/268_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Avocado Green 1/r0_274_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cherry Wax Red 3/r1_10_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Raspberry 4/r1_72_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Granadilla 1/r_26_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Watermelon 1/232_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cantaloupe 2/r_32_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Avocado Black 1/r2_285_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Maracuja 1/93_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Cantaloupe 3/r1_162_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple Golden 2/265_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Lemon Meyer 1/260_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Blackberry 2/r0_124_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Fig 1/r2_21_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Strawberry 3/r1_280_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Recien
+muestra_fruits360/Training/Apple 20/r1_110_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Pear Monster 1/r_71_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Guava 1/r_81_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Pear 10/r2_196_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Pear 11/r1_196_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Peach 4/r0_56_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Banana 4/r1_0_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Orange 2/r2_269_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Lemon 1/r_229_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Pear 9/r2_68_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Peach 6/r2_306_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Apple 10/r2_61_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Banana Lady Finger 1/r2_173_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Apple Red Yellow 2/r_22_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Peach 3/r3_290_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Grape White 3/257_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Pear 3/r0_42_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Pear 1/r_196_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Apple Golden 1/305_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Banana 3/r0_192_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Pear Williams 1/59_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Leve
+muestra_fruits360/Training/Apple 19/r0_105_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Podrido
+muestra_fruits360/Training/Pear 6/r0_300_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Podrido
+muestra_fruits360/Training/Pear Abate 1/r_22_100.jpg,ajuste de catálogo,Sin etiqueta de estado,Podrido

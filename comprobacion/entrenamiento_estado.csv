@@ -1,0 +1,1439 @@
+archivo,estado_inicial,fuente
+muestra_fruits360/Training/Almonds 1/r0_76_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 10/r2_262_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 11/r1_208_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 14/r1_265_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 17/r2_269_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 22/r2_125_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 5/r1_162_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 6/r0_66_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Braeburn 1/123_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Crimson Snow 1/r_244_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Granny Smith 1/r_318_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Pink Lady 1/r_106_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Red 1/r_250_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Red 2/r_225_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Red Yellow 1/208_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado 1/r_167_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado 2/r_206_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado Black 1/r1_213_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado Black 2/r1_129_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado Green 1/r2_170_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Banana 3/r0_40_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/BlackBerry 3/r0_73_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/BlackBerry 4/r0_138_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Blackberry 1/r0_0_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Blackberry 2/r0_281_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Blueberry 1/r_136_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cantaloupe 3/r1_53_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherimoya 1/r3_102_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry 1/r_112_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry 2/125_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry 3/r0_189_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry 4/r1_102_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry 5/r2_262_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Rainier 1/281_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Rainier 3/r0_117_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Sour 1/r1_1_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax 1/r2_106_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax 2/r0_2_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Black 1/121_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Red 1/230_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Red 2/r0_69_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Red 3/r1_280_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Yellow 1/r_162_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cocos 1/207_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Fig 1/r_102_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Granadilla 1/r_93_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grape 1/r0_108_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grape White 2/13_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grape pink 2/r1_233_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grapefruit Pink 1/r_86_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Guava 1/255_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Kiwi 1/r_161_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Kiwi 3/r1_17_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Lemon Meyer 1/r_147_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Mandarine 1/r_273_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Mango 1/27_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Mango Red 1/27_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Orange 1/r_304_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Orange 5/r0_85_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Papaya 1/163_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Papaya 2/r2_294_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Peach 1/263_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pear 14/r1_148_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pear 2/r_23_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pear Forelle 1/r2_73_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Physalis 1/r_239_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pineapple 1/r_193_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pineapple Mini 1/r_205_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pitahaya Red 1/r_119_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Plum 2/r_9_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Plum 3/200_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Plum 4/r1_57_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Plum 5/r2_193_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pomegranate 1/219_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 2/r2_240_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 3/r1_208_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 4/r0_128_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 5/r0_250_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 6/r0_144_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Strawberry 2/r1_4_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Strawberry Wedge 1/r2_166_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Watermelon 1/278_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/grape pink 3/r1_268_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/orange 4/r1_222_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 18/r1_268_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple 20/r0_189_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple Golden 1/r_149_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple Golden 2/r_172_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple Golden 3/r_155_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple Red Delicious 1/r_262_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple Red Yellow 2/r_188_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apricot 1/r_181_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Banana 1/325_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Banana 2/r1_98_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Banana 4/r1_201_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Banana Lady Finger 1/r2_62_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Cantaloupe 2/r_11_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Grape White 1/r_37_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Grape White 3/r_319_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Grape White 4/r_119_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Grapefruit White 1/24_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Kiwi 2/r1_245_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Lemon 1/r_102_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Limes 1/r_294_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Maracuja 1/r_281_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Orange 3/r0_188_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Peach 2/r2_132_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Peach 4/r2_65_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Peach 6/r1_17_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 1/r_218_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 11/r1_41_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 12/r1_152_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 3/r2_44_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 5/r2_105_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear Monster 1/r_162_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear Red 1/r2_289_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear Williams 1/189_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Strawberry 1/r_201_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple 12/r1_28_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Apple 13/r0_37_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Apple 19/r0_80_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Apple 21/r1_170_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Apple 23/r1_25_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Apple 7/r1_13_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Apple 8/r0_265_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Apple 9/r1_237_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Cactus fruit 1/r_73_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Carambola 2/r0_78_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Carambola 3/r1_293_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Orange 2/r2_262_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Orange peeled 1/r1_281_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Peach 3/r3_232_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Peach 5/r2_233_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pear 10/r0_181_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pear 6/r0_73_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pear 7/r0_181_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pear 8/r3_34_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pear 9/r1_17_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pear Abate 1/r_65_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pear Stone 1/r2_69_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pitahaya red 2/r1_162_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pitahaya red 3/r0_266_100.jpg,Podrido,revisado_catalogo
+dataset/Recien/Image231 (9).png,Recien,revisado_campo
+dataset/Leve/Image941.png,Recien,revisado_campo
+dataset/Leve/Image1701.png,Recien,revisado_campo
+dataset/Recien/Image127 (13).png,Recien,revisado_campo
+dataset/Recien/Image35 (9).png,Recien,revisado_campo
+dataset/Recien/Image223 (14).png,Recien,revisado_campo
+dataset/Recien/Image59 (3).png,Recien,revisado_campo
+dataset/Recien/Image29 (12).png,Recien,revisado_campo
+dataset/Leve/Image2903.png,Recien,revisado_campo
+dataset/Recien/Image149 (11).png,Recien,revisado_campo
+dataset/Recien/Image207 (9).png,Recien,revisado_campo
+dataset/Leve/Image1909.png,Recien,revisado_campo
+dataset/Leve/Image217 (2).png,Recien,revisado_campo
+dataset/Recien/Image13 (7).png,Recien,revisado_campo
+dataset/Leve/Image1649.png,Recien,revisado_campo
+dataset/Recien/Image341 (3).png,Recien,revisado_campo
+dataset/Recien/Image21 (24).png,Recien,revisado_campo
+dataset/Recien/Image161 (4).png,Recien,revisado_campo
+dataset/Leve/Image837.png,Recien,revisado_campo
+dataset/Recien/Image193.png,Recien,revisado_campo
+dataset/Recien/Image1465 (2).png,Recien,revisado_campo
+dataset/Leve/Image1261.png,Recien,revisado_campo
+dataset/Leve/Image1845 (2).png,Recien,revisado_campo
+dataset/Recien/Image165 (3).png,Recien,revisado_campo
+dataset/Leve/Image609.png,Recien,revisado_campo
+dataset/Leve/Image251.png,Recien,revisado_campo
+dataset/Recien/Image1397.png,Recien,revisado_campo
+dataset/Recien/Image119.png,Recien,revisado_campo
+dataset/Recien/Image389 (2).png,Recien,revisado_campo
+dataset/Leve/Image727.png,Recien,revisado_campo
+muestra_fruits360/Training/Physalis 1/169_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Physalis with Husk 1/82_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apricot 1/r_246_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apricot 1/121_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apricot 1/222_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Almonds 1/r0_164_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Almonds 1/r0_210_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Almonds 1/r0_65_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Almonds 1/r0_105_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Blueberry 1/r_166_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Blueberry 1/160_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Blueberry 1/r_88_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Blueberry 1/11_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry 1/204_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Red 2/r0_201_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Black 1/322_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax 2/r0_238_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherimoya 1/r3_180_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherimoya 1/r0_280_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherimoya 1/r2_306_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherimoya 1/r3_150_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Plum 2/131_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Plum 4/r0_224_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cocos 1/r_111_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cocos 1/138_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cocos 1/r_306_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cocos 1/323_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Peach Flat 1/250_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Peach 2/266_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Peach 1/163_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 5/r0_65_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 3/r0_260_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 4/r1_121_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Strawberry 1/r_270_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Strawberry 2/r0_276_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pomegranate 1/113_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pomegranate 1/r_96_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Granadilla 1/r_309_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Granadilla 1/46_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Guava 1/226_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Guava 1/143_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Fig 1/r2_53_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Fig 1/161_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Fig 1/r_228_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Fig 1/r_91_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Kiwi 2/r2_122_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Kiwi 1/163_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Kiwi 3/r0_81_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Lemon Meyer 1/325_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Lemon Meyer 1/r_114_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Lemon 1/131_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Limes 1/220_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Limes 1/14_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Mandarine 1/92_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Mandarine 1/r_301_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Mango 1/42_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Mango Red 1/203_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Mango Red 1/r_258_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Mango 1/r_154_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Crimson Snow 1/r_262_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Maracuja 1/76_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cantaloupe 2/r_76_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cantaloupe 1/r_182_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cantaloupe 3/r0_77_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cantaloupe 3/r0_192_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Orange 1/176_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado Green 1/r0_298_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado Black 1/r0_28_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado 2/247_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado Black 2/r0_225_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pear 2/143_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pitahaya Red 1/r_204_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pineapple 1/256_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pineapple Mini 1/35_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pineapple Mini 1/r_10_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pineapple Mini 1/r_132_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Banana 3/r0_158_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Watermelon 1/141_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Watermelon 1/r_15_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Watermelon 1/101_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grapefruit Pink 1/228_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grapefruit White 1/125_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cactus fruit green 1/r0_41_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grape White 1/32_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grape White 2/206_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/BlackBerry 3/r1_80_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/BlackBerry 3/r1_297_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Blackberry 1/r1_240_100.jpg,Recien,revisado_catalogo
+dataset/Leve/Image2803.png,Leve,revisado_campo
+dataset/Leve/Image399.png,Leve,revisado_campo
+dataset/Leve/Image625.png,Leve,revisado_campo
+dataset/Leve/Image2919 (2).png,Leve,revisado_campo
+dataset/Recien/Image355.png,Leve,revisado_campo
+dataset/Recien/Image267.png,Leve,revisado_campo
+dataset/Leve/Image2737.png,Leve,revisado_campo
+muestra_fruits360/Training/Apricot 1/r_186_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Carambola 1/r_61_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Plum 5/r2_102_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Strawberry 1/133_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pomegranate 1/r_56_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Granadilla 1/r_241_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Granadilla 1/r_213_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Guava 1/r_88_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Guava 1/r_181_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Kiwi 2/r1_260_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Lemon 1/r_129_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Limes 1/r_256_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Limes 1/r_311_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Mandarine 1/r_177_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Mandarine 1/r_137_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple Golden 3/174_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple 14/r0_221_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Papaya 2/r1_148_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Papaya 1/r_206_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 3/r2_54_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 5/r1_272_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Banana 2/r1_218_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Banana Lady Finger 1/65_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Watermelon 1/r_234_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Grapefruit White 1/r_317_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Grapefruit Pink 1/r_305_100.jpg,Leve,revisado_catalogo
+dataset/Podrido/Image1669 (2).png,Podrido,revisado_campo
+dataset/Podrido/Image1243 (2).png,Podrido,revisado_campo
+dataset/Podrido/Image2265.png,Podrido,revisado_campo
+dataset/Leve/Image687.png,Podrido,revisado_campo
+dataset/Podrido/Image3741.png,Podrido,revisado_campo
+dataset/Podrido/Image4333.png,Podrido,revisado_campo
+dataset/Podrido/Image1475.png,Podrido,revisado_campo
+dataset/Podrido/Image453.png,Podrido,revisado_campo
+dataset/Podrido/Image145 (2).png,Podrido,revisado_campo
+dataset/Podrido/Image273 (4).png,Podrido,revisado_campo
+dataset/Podrido/Image3953.png,Podrido,revisado_campo
+dataset/Podrido/Image4419.png,Podrido,revisado_campo
+dataset/Podrido/Image467 (2).png,Podrido,revisado_campo
+dataset/Podrido/Image1649 (2).png,Podrido,revisado_campo
+dataset/Podrido/Image2211.png,Podrido,revisado_campo
+dataset/Podrido/Image397.png,Podrido,revisado_campo
+dataset/Podrido/Image315 (4).png,Podrido,revisado_campo
+dataset/Podrido/Image1063 (2).png,Podrido,revisado_campo
+dataset/Podrido/Image59 (2).png,Podrido,revisado_campo
+dataset/Podrido/Image3831.png,Podrido,revisado_campo
+dataset/Podrido/Image4235.png,Podrido,revisado_campo
+dataset/Podrido/Image713.png,Podrido,revisado_campo
+dataset/Podrido/Image1607.png,Podrido,revisado_campo
+dataset/Podrido/Image395 (3).png,Podrido,revisado_campo
+dataset/Podrido/Image1615 (2).png,Podrido,revisado_campo
+dataset/Podrido/Image651.png,Podrido,revisado_campo
+dataset/Podrido/Image1911.png,Podrido,revisado_campo
+dataset/Podrido/Image255 (3).png,Podrido,revisado_campo
+dataset/Podrido/Image2101.png,Podrido,revisado_campo
+dataset/Podrido/Image343 (4).png,Podrido,revisado_campo
+dataset/Leve/Image465.png,Podrido,revisado_campo
+dataset/Podrido/Image359.png,Podrido,revisado_campo
+dataset/Podrido/Image1351.png,Podrido,revisado_campo
+dataset/Leve/Image547.png,Podrido,revisado_campo
+dataset/Podrido/Image4397.png,Podrido,revisado_campo
+muestra_fruits360/Training/Carambola 2/r0_233_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Carambola 2/r0_198_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Carambola 2/r1_245_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Orange peeled 1/r1_286_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pitahaya red 3/r2_193_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pitahaya red 2/r1_28_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pitahaya red 3/r0_261_100.jpg,Podrido,revisado_catalogo
+dataset/Recien/Image47 (8).png,Recien,revisado_campo
+dataset/Podrido/Image133.png,Podrido,revisado_campo
+dataset/Leve/Image469.png,Podrido,revisado_campo
+dataset/Recien/Image37 (12).png,Recien,revisado_campo
+dataset/Recien/Image99 (7).png,Recien,revisado_campo
+dataset/Podrido/Image403 (3).png,Podrido,revisado_campo
+dataset/Recien/Image69 (9).png,Recien,revisado_campo
+dataset/Leve/Image2859 (2).png,Leve,revisado_campo
+dataset/Podrido/Image307 (4).png,Podrido,revisado_campo
+dataset/Podrido/Image1897.png,Podrido,revisado_campo
+dataset/Podrido/Image3963.png,Podrido,revisado_campo
+dataset/Recien/Image153 (11).png,Recien,revisado_campo
+dataset/Podrido/Image1277 (2).png,Podrido,revisado_campo
+dataset/Podrido/Image1511.png,Podrido,revisado_campo
+dataset/Recien/Image1437.png,Recien,revisado_campo
+dataset/Recien/Image171 (4).png,Recien,revisado_campo
+dataset/Leve/Image2907.png,Leve,revisado_campo
+dataset/Podrido/Image4299.png,Podrido,revisado_campo
+dataset/Recien/Image353 (3).png,Recien,revisado_campo
+dataset/Recien/Image225.png,Recien,revisado_campo
+dataset/Podrido/Image95 (2).png,Podrido,revisado_campo
+dataset/Recien/Image123 (3).png,Recien,revisado_campo
+dataset/Leve/Image603.png,Leve,revisado_campo
+muestra_fruits360/Training/Cherry Wax 2/r0_298_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grape 1/r1_16_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pitahaya Red 1/87_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Orange 5/r1_268_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 14/r1_201_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Almonds 1/r0_249_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Orange 1/r_171_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Red 2/187_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Blackberry 1/r0_13_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pear Red 1/r2_3_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Limes 1/273_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherimoya 1/r0_204_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cactus fruit red 1/r1_85_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Rainier 3/r2_200_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Braeburn 1/r_296_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Pink Lady 1/53_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 5/r0_130_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado Black 2/r1_116_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Banana Red 1/19_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado 1/r_174_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 13/r0_124_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Strawberry Wedge 1/r_26_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry 4/r1_196_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pear 14/r2_142_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Physalis with Husk 1/r_292_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Peach Flat 1/r_265_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax 1/r1_169_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Strawberry 2/r0_93_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 2/r0_54_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 1/r_153_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Black 1/r_302_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/BlackBerry 4/r0_205_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Mango 1/r_112_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Kiwi 3/r1_212_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 6/r0_157_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cantaloupe 1/r_7_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grape White 2/r_305_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Golden 3/209_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Kiwi 1/171_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Red 1/r_192_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 5/r1_176_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Sour 1/r1_206_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grape Blue 1/438_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Red Yellow 1/222_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry 5/r0_97_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grapefruit White 1/139_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cocos 1/r_198_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grapefruit Pink 1/116_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pineapple 1/r_236_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grape White 1/118_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Physalis 1/207_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 6/r1_73_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry 3/r1_296_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Grape White 4/79_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Rainier 2/r1_125_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Yellow 1/r_241_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Red 2/r0_118_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 3/r1_248_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Peach 2/273_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pineapple Mini 1/r_110_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 22/r0_302_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Pear Forelle 1/r_249_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Granny Smith 1/212_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Blueberry 1/268_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado Green 1/r0_274_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cherry Wax Red 3/r1_10_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Raspberry 4/r1_72_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Granadilla 1/r_26_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Watermelon 1/232_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cantaloupe 2/r_32_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Avocado Black 1/r2_285_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Maracuja 1/93_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Cantaloupe 3/r1_162_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple Golden 2/265_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Lemon Meyer 1/260_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Blackberry 2/r0_124_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Fig 1/r2_21_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Strawberry 3/r1_280_100.jpg,Recien,revisado_catalogo
+muestra_fruits360/Training/Apple 20/r1_110_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear Monster 1/r_71_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Guava 1/r_81_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 10/r2_196_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 11/r1_196_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Peach 4/r0_56_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Banana 4/r1_0_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Orange 2/r2_269_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Lemon 1/r_229_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 9/r2_68_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Peach 6/r2_306_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple 10/r2_61_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Banana Lady Finger 1/r2_173_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple Red Yellow 2/r_22_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Peach 3/r3_290_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Grape White 3/257_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 3/r0_42_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear 1/r_196_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple Golden 1/305_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Banana 3/r0_192_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Pear Williams 1/59_100.jpg,Leve,revisado_catalogo
+muestra_fruits360/Training/Apple 19/r0_105_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pear 6/r0_300_100.jpg,Podrido,revisado_catalogo
+muestra_fruits360/Training/Pear Abate 1/r_22_100.jpg,Podrido,revisado_catalogo
+aumento_sintetico/Aguaymanto/1.jpg,Recien,sint
+aumento_sintetico/Aguaymanto/2.jpg,Recien,sint
+aumento_sintetico/Aguaymanto/3.jpg,Recien,sint
+aumento_sintetico/Aguaymanto/4.jpg,Leve,sint
+aumento_sintetico/Aguaymanto/5.jpg,Leve,sint
+aumento_sintetico/Aguaymanto/6.jpg,Podrido,sint
+aumento_sintetico/Carambola/1.jpg,Recien,sint
+aumento_sintetico/Carambola/2.jpg,Recien,sint
+aumento_sintetico/Carambola/3.jpg,Recien,sint
+aumento_sintetico/Carambola/4.jpg,Leve,sint
+aumento_sintetico/Carambola/5.jpg,Leve,sint
+aumento_sintetico/Carambola/6.jpg,Podrido,sint
+aumento_sintetico/Coco/1.jpg,Recien,sint
+aumento_sintetico/Coco/2.jpg,Recien,sint
+aumento_sintetico/Coco/3.jpg,Recien,sint
+aumento_sintetico/Coco/6.jpg,Podrido,sint
+aumento_sintetico/Mandarina/1.jpg,Recien,sint
+aumento_sintetico/Mandarina/2.jpg,Recien,sint
+aumento_sintetico/Mandarina/3.jpg,Recien,sint
+aumento_sintetico/Mandarina/4.jpg,Leve,sint
+aumento_sintetico/Mandarina/5.jpg,Leve,sint
+aumento_sintetico/Mandarina/6.jpg,Podrido,sint
+aumento_sintetico/Mango/1.jpg,Recien,sint
+aumento_sintetico/Mango/2.jpg,Recien,sint
+aumento_sintetico/Mango/3.jpg,Recien,sint
+aumento_sintetico/Mango/4.jpg,Leve,sint
+aumento_sintetico/Mango/5.jpg,Leve,sint
+aumento_sintetico/Mango/6.jpg,Podrido,sint
+aumento_sintetico/Manzana/1.jpg,Recien,sint
+aumento_sintetico/Manzana/2.jpg,Recien,sint
+aumento_sintetico/Manzana/3.jpg,Recien,sint
+aumento_sintetico/Manzana/4.jpg,Leve,sint
+aumento_sintetico/Manzana/5.jpg,Leve,sint
+aumento_sintetico/Manzana/6.jpg,Podrido,sint
+aumento_sintetico/Melón/1.jpg,Recien,sint
+aumento_sintetico/Melón/2.jpg,Recien,sint
+aumento_sintetico/Melón/3.jpg,Recien,sint
+aumento_sintetico/Melón/4.jpg,Leve,sint
+aumento_sintetico/Melón/5.jpg,Leve,sint
+aumento_sintetico/Melón/6.jpg,Podrido,sint
+aumento_sintetico/Naranja/1.jpg,Recien,sint
+aumento_sintetico/Naranja/2.jpg,Recien,sint
+aumento_sintetico/Naranja/3.jpg,Recien,sint
+aumento_sintetico/Naranja/4.jpg,Leve,sint
+aumento_sintetico/Naranja/5.jpg,Leve,sint
+aumento_sintetico/Naranja/6.jpg,Podrido,sint
+aumento_sintetico/Palta/1.jpg,Recien,sint
+aumento_sintetico/Palta/2.jpg,Recien,sint
+aumento_sintetico/Palta/3.jpg,Recien,sint
+aumento_sintetico/Palta/4.jpg,Leve,sint
+aumento_sintetico/Palta/5.jpg,Leve,sint
+aumento_sintetico/Palta/6.jpg,Podrido,sint
+aumento_sintetico/Pera/1.jpg,Recien,sint
+aumento_sintetico/Pera/2.jpg,Recien,sint
+aumento_sintetico/Pera/3.jpg,Recien,sint
+aumento_sintetico/Pera/4.jpg,Leve,sint
+aumento_sintetico/Pera/5.jpg,Leve,sint
+aumento_sintetico/Pera/6.jpg,Podrido,sint
+aumento_sintetico/Plátano/1.jpg,Recien,sint
+aumento_sintetico/Plátano/2.jpg,Recien,sint
+aumento_sintetico/Plátano/3.jpg,Recien,sint
+aumento_sintetico/Plátano/4.jpg,Leve,sint
+aumento_sintetico/Plátano/5.jpg,Leve,sint
+aumento_sintetico/Plátano/6.jpg,Podrido,sint
+aumento_sintetico/Toronja/1.jpg,Recien,sint
+aumento_sintetico/Toronja/2.jpg,Recien,sint
+aumento_sintetico/Toronja/3.jpg,Recien,sint
+aumento_sintetico/Toronja/4.jpg,Leve,sint
+aumento_sintetico/Toronja/5.jpg,Leve,sint
+aumento_sintetico/Toronja/6.jpg,Podrido,sint
+dataset/Leve/Image1.png,Leve,estado
+dataset/Leve/Image1005.png,Leve,estado
+dataset/Leve/Image1007.png,Leve,estado
+dataset/Leve/Image11.png,Leve,estado
+dataset/Leve/Image1169.png,Leve,estado
+dataset/Leve/Image1175.png,Leve,estado
+dataset/Leve/Image1177.png,Leve,estado
+dataset/Leve/Image1183.png,Leve,estado
+dataset/Leve/Image1185.png,Leve,estado
+dataset/Leve/Image1197.png,Leve,estado
+dataset/Leve/Image1207.png,Leve,estado
+dataset/Leve/Image1213.png,Leve,estado
+dataset/Leve/Image1219.png,Leve,estado
+dataset/Leve/Image1235.png,Leve,estado
+dataset/Leve/Image1239.png,Leve,estado
+dataset/Leve/Image1247.png,Leve,estado
+dataset/Leve/Image1253.png,Leve,estado
+dataset/Leve/Image1273.png,Leve,estado
+dataset/Leve/Image1275.png,Leve,estado
+dataset/Leve/Image1281.png,Leve,estado
+dataset/Leve/Image1285.png,Leve,estado
+dataset/Leve/Image1291.png,Leve,estado
+dataset/Leve/Image1295.png,Leve,estado
+dataset/Leve/Image1307.png,Leve,estado
+dataset/Leve/Image1317.png,Leve,estado
+dataset/Leve/Image1323.png,Leve,estado
+dataset/Leve/Image1331.png,Leve,estado
+dataset/Leve/Image1333.png,Leve,estado
+dataset/Leve/Image1337.png,Leve,estado
+dataset/Leve/Image1347.png,Leve,estado
+dataset/Leve/Image1623.png,Leve,estado
+dataset/Leve/Image1627.png,Leve,estado
+dataset/Leve/Image1643.png,Leve,estado
+dataset/Leve/Image1653.png,Leve,estado
+dataset/Leve/Image1657.png,Leve,estado
+dataset/Leve/Image1689.png,Leve,estado
+dataset/Leve/Image1691.png,Leve,estado
+dataset/Leve/Image1695.png,Leve,estado
+dataset/Leve/Image1697.png,Leve,estado
+dataset/Leve/Image17.png,Leve,estado
+dataset/Leve/Image1703.png,Leve,estado
+dataset/Leve/Image1705.png,Leve,estado
+dataset/Leve/Image1707.png,Leve,estado
+dataset/Leve/Image1709.png,Leve,estado
+dataset/Leve/Image1719.png,Leve,estado
+dataset/Leve/Image1723.png,Leve,estado
+dataset/Leve/Image1731 (2).png,Leve,estado
+dataset/Leve/Image1735 (2).png,Leve,estado
+dataset/Leve/Image1745 (2).png,Leve,estado
+dataset/Leve/Image1757 (2).png,Leve,estado
+dataset/Leve/Image1759 (2).png,Leve,estado
+dataset/Leve/Image1769 (2).png,Leve,estado
+dataset/Leve/Image1771 (2).png,Leve,estado
+dataset/Leve/Image1777 (2).png,Leve,estado
+dataset/Leve/Image1793 (2).png,Leve,estado
+dataset/Leve/Image1809 (2).png,Leve,estado
+dataset/Leve/Image1813 (2).png,Leve,estado
+dataset/Leve/Image1815 (2).png,Leve,estado
+dataset/Leve/Image1819 (2).png,Leve,estado
+dataset/Leve/Image1821 (2).png,Leve,estado
+dataset/Leve/Image1829 (2).png,Leve,estado
+dataset/Leve/Image1841.png,Leve,estado
+dataset/Leve/Image1843.png,Leve,estado
+dataset/Leve/Image1849.png,Leve,estado
+dataset/Leve/Image1851 (2).png,Leve,estado
+dataset/Leve/Image1857 (2).png,Leve,estado
+dataset/Leve/Image1857.png,Leve,estado
+dataset/Leve/Image1865 (2).png,Leve,estado
+dataset/Leve/Image1867 (2).png,Leve,estado
+dataset/Leve/Image1871 (2).png,Leve,estado
+dataset/Leve/Image1877 (2).png,Leve,estado
+dataset/Leve/Image1879.png,Leve,estado
+dataset/Leve/Image1881.png,Leve,estado
+dataset/Leve/Image1883 (2).png,Leve,estado
+dataset/Leve/Image1889 (2).png,Leve,estado
+dataset/Leve/Image1895.png,Leve,estado
+dataset/Leve/Image1899.png,Leve,estado
+dataset/Leve/Image19.png,Leve,estado
+dataset/Leve/Image1901.png,Leve,estado
+dataset/Leve/Image1913.png,Leve,estado
+dataset/Leve/Image1925.png,Leve,estado
+dataset/Leve/Image1935.png,Leve,estado
+dataset/Leve/Image1939.png,Leve,estado
+dataset/Leve/Image1945.png,Leve,estado
+dataset/Leve/Image1951.png,Leve,estado
+dataset/Leve/Image1973.png,Leve,estado
+dataset/Leve/Image1985.png,Leve,estado
+dataset/Leve/Image1987.png,Leve,estado
+dataset/Leve/Image209 (2).png,Leve,estado
+dataset/Leve/Image21.png,Leve,estado
+dataset/Leve/Image211 (2).png,Leve,estado
+dataset/Leve/Image237 (2).png,Leve,estado
+dataset/Leve/Image241.png,Leve,estado
+dataset/Leve/Image245.png,Leve,estado
+dataset/Leve/Image249.png,Leve,estado
+dataset/Leve/Image261.png,Leve,estado
+dataset/Leve/Image265.png,Leve,estado
+dataset/Leve/Image267.png,Leve,estado
+dataset/Leve/Image2725.png,Leve,estado
+dataset/Leve/Image2731.png,Leve,estado
+dataset/Leve/Image2743.png,Leve,estado
+dataset/Leve/Image2747.png,Leve,estado
+dataset/Leve/Image2751.png,Leve,estado
+dataset/Leve/Image2769.png,Leve,estado
+dataset/Leve/Image2771.png,Leve,estado
+dataset/Leve/Image2773.png,Leve,estado
+dataset/Leve/Image2775.png,Leve,estado
+dataset/Leve/Image2783.png,Leve,estado
+dataset/Leve/Image2785.png,Leve,estado
+dataset/Leve/Image2789.png,Leve,estado
+dataset/Leve/Image2791.png,Leve,estado
+dataset/Leve/Image2805.png,Leve,estado
+dataset/Leve/Image2809.png,Leve,estado
+dataset/Leve/Image2821.png,Leve,estado
+dataset/Leve/Image2825.png,Leve,estado
+dataset/Leve/Image2827.png,Leve,estado
+dataset/Leve/Image2837.png,Leve,estado
+dataset/Leve/Image2841.png,Leve,estado
+dataset/Leve/Image2845 (2).png,Leve,estado
+dataset/Leve/Image2845.png,Leve,estado
+dataset/Leve/Image2847.png,Leve,estado
+dataset/Leve/Image2855 (2).png,Leve,estado
+dataset/Leve/Image2855.png,Leve,estado
+dataset/Leve/Image2861.png,Leve,estado
+dataset/Leve/Image2863.png,Leve,estado
+dataset/Leve/Image2865.png,Leve,estado
+dataset/Leve/Image2867.png,Leve,estado
+dataset/Leve/Image2869.png,Leve,estado
+dataset/Leve/Image2873 (2).png,Leve,estado
+dataset/Leve/Image2881 (2).png,Leve,estado
+dataset/Leve/Image2883.png,Leve,estado
+dataset/Leve/Image2885.png,Leve,estado
+dataset/Leve/Image2889.png,Leve,estado
+dataset/Leve/Image2891 (2).png,Leve,estado
+dataset/Leve/Image2893 (2).png,Leve,estado
+dataset/Leve/Image2897 (2).png,Leve,estado
+dataset/Leve/Image2901 (2).png,Leve,estado
+dataset/Leve/Image2901.png,Leve,estado
+dataset/Leve/Image2905 (2).png,Leve,estado
+dataset/Leve/Image2907 (2).png,Leve,estado
+dataset/Leve/Image2911 (2).png,Leve,estado
+dataset/Leve/Image2911.png,Leve,estado
+dataset/Leve/Image2915 (2).png,Leve,estado
+dataset/Leve/Image2921.png,Leve,estado
+dataset/Leve/Image2929 (2).png,Leve,estado
+dataset/Leve/Image2929.png,Leve,estado
+dataset/Leve/Image2931.png,Leve,estado
+dataset/Leve/Image2933 (2).png,Leve,estado
+dataset/Leve/Image2935 (2).png,Leve,estado
+dataset/Leve/Image2939 (2).png,Leve,estado
+dataset/Leve/Image2945 (2).png,Leve,estado
+dataset/Leve/Image2945.png,Leve,estado
+dataset/Leve/Image2951 (2).png,Leve,estado
+dataset/Leve/Image2953 (2).png,Leve,estado
+dataset/Leve/Image2965.png,Leve,estado
+dataset/Leve/Image2967 (2).png,Leve,estado
+dataset/Leve/Image2971 (2).png,Leve,estado
+dataset/Leve/Image2971.png,Leve,estado
+dataset/Leve/Image2975.png,Leve,estado
+dataset/Leve/Image2981.png,Leve,estado
+dataset/Leve/Image2993.png,Leve,estado
+dataset/Leve/Image3011.png,Leve,estado
+dataset/Leve/Image3021.png,Leve,estado
+dataset/Leve/Image367.png,Leve,estado
+dataset/Leve/Image369.png,Leve,estado
+dataset/Leve/Image393.png,Leve,estado
+dataset/Leve/Image395.png,Leve,estado
+dataset/Leve/Image397.png,Leve,estado
+dataset/Leve/Image41.png,Leve,estado
+dataset/Leve/Image411.png,Leve,estado
+dataset/Leve/Image417.png,Leve,estado
+dataset/Leve/Image419.png,Leve,estado
+dataset/Leve/Image431.png,Leve,estado
+dataset/Leve/Image447.png,Leve,estado
+dataset/Leve/Image449.png,Leve,estado
+dataset/Leve/Image45.png,Leve,estado
+dataset/Leve/Image459.png,Leve,estado
+dataset/Leve/Image461.png,Leve,estado
+dataset/Leve/Image463.png,Leve,estado
+dataset/Leve/Image467 (2).png,Leve,estado
+dataset/Leve/Image475 (2).png,Leve,estado
+dataset/Leve/Image479.png,Leve,estado
+dataset/Leve/Image481 (2).png,Leve,estado
+dataset/Leve/Image481.png,Leve,estado
+dataset/Leve/Image483 (2).png,Leve,estado
+dataset/Leve/Image485 (2).png,Leve,estado
+dataset/Leve/Image491.png,Leve,estado
+dataset/Leve/Image495 (2).png,Leve,estado
+dataset/Leve/Image499 (2).png,Leve,estado
+dataset/Leve/Image501 (2).png,Leve,estado
+dataset/Leve/Image501.png,Leve,estado
+dataset/Leve/Image505 (2).png,Leve,estado
+dataset/Leve/Image509.png,Leve,estado
+dataset/Leve/Image511.png,Leve,estado
+dataset/Leve/Image513 (2).png,Leve,estado
+dataset/Leve/Image517 (2).png,Leve,estado
+dataset/Leve/Image529 (2).png,Leve,estado
+dataset/Leve/Image533.png,Leve,estado
+dataset/Leve/Image539 (2).png,Leve,estado
+dataset/Leve/Image539.png,Leve,estado
+dataset/Leve/Image541 (2).png,Leve,estado
+dataset/Leve/Image541.png,Leve,estado
+dataset/Leve/Image543.png,Leve,estado
+dataset/Leve/Image545 (2).png,Leve,estado
+dataset/Leve/Image549 (2).png,Leve,estado
+dataset/Leve/Image555.png,Leve,estado
+dataset/Leve/Image561.png,Leve,estado
+dataset/Leve/Image565.png,Leve,estado
+dataset/Leve/Image567.png,Leve,estado
+dataset/Leve/Image573.png,Leve,estado
+dataset/Leve/Image579.png,Leve,estado
+dataset/Leve/Image581.png,Leve,estado
+dataset/Leve/Image589.png,Leve,estado
+dataset/Leve/Image593.png,Leve,estado
+dataset/Leve/Image595.png,Leve,estado
+dataset/Leve/Image615 (2).png,Leve,estado
+dataset/Leve/Image615.png,Leve,estado
+dataset/Leve/Image617 (2).png,Leve,estado
+dataset/Leve/Image619.png,Leve,estado
+dataset/Leve/Image621 (2).png,Leve,estado
+dataset/Leve/Image629 (2).png,Leve,estado
+dataset/Leve/Image629.png,Leve,estado
+dataset/Leve/Image631.png,Leve,estado
+dataset/Leve/Image641 (2).png,Leve,estado
+dataset/Leve/Image649 (2).png,Leve,estado
+dataset/Leve/Image653 (2).png,Leve,estado
+dataset/Leve/Image657 (2).png,Leve,estado
+dataset/Leve/Image659 (2).png,Leve,estado
+dataset/Leve/Image659.png,Leve,estado
+dataset/Leve/Image661 (2).png,Leve,estado
+dataset/Leve/Image661.png,Leve,estado
+dataset/Leve/Image669.png,Leve,estado
+dataset/Leve/Image671 (2).png,Leve,estado
+dataset/Leve/Image677 (2).png,Leve,estado
+dataset/Leve/Image677.png,Leve,estado
+dataset/Leve/Image689 (2).png,Leve,estado
+dataset/Leve/Image695 (2).png,Leve,estado
+dataset/Leve/Image697 (2).png,Leve,estado
+dataset/Leve/Image701.png,Leve,estado
+dataset/Leve/Image703 (2).png,Leve,estado
+dataset/Leve/Image711.png,Leve,estado
+dataset/Leve/Image719.png,Leve,estado
+dataset/Leve/Image721.png,Leve,estado
+dataset/Leve/Image739.png,Leve,estado
+dataset/Leve/Image749.png,Leve,estado
+dataset/Leve/Image751.png,Leve,estado
+dataset/Leve/Image757.png,Leve,estado
+dataset/Leve/Image761.png,Leve,estado
+dataset/Leve/Image763.png,Leve,estado
+dataset/Leve/Image765.png,Leve,estado
+dataset/Leve/Image769 (2).png,Leve,estado
+dataset/Leve/Image777.png,Leve,estado
+dataset/Leve/Image785.png,Leve,estado
+dataset/Leve/Image801.png,Leve,estado
+dataset/Leve/Image803.png,Leve,estado
+dataset/Leve/Image811.png,Leve,estado
+dataset/Leve/Image813.png,Leve,estado
+dataset/Leve/Image819.png,Leve,estado
+dataset/Leve/Image823.png,Leve,estado
+dataset/Leve/Image827.png,Leve,estado
+dataset/Leve/Image831.png,Leve,estado
+dataset/Leve/Image839.png,Leve,estado
+dataset/Leve/Image841.png,Leve,estado
+dataset/Leve/Image845.png,Leve,estado
+dataset/Leve/Image847.png,Leve,estado
+dataset/Leve/Image849.png,Leve,estado
+dataset/Leve/Image859.png,Leve,estado
+dataset/Leve/Image861.png,Leve,estado
+dataset/Leve/Image867.png,Leve,estado
+dataset/Leve/Image871.png,Leve,estado
+dataset/Leve/Image873.png,Leve,estado
+dataset/Leve/Image881.png,Leve,estado
+dataset/Leve/Image887.png,Leve,estado
+dataset/Leve/Image895.png,Leve,estado
+dataset/Leve/Image899.png,Leve,estado
+dataset/Leve/Image9.png,Leve,estado
+dataset/Leve/Image903.png,Leve,estado
+dataset/Leve/Image905.png,Leve,estado
+dataset/Leve/Image919.png,Leve,estado
+dataset/Leve/Image923.png,Leve,estado
+dataset/Leve/Image927.png,Leve,estado
+dataset/Leve/Image931.png,Leve,estado
+dataset/Leve/Image935.png,Leve,estado
+dataset/Leve/Image937.png,Leve,estado
+dataset/Leve/Image947.png,Leve,estado
+dataset/Leve/Image949.png,Leve,estado
+dataset/Leve/Image951.png,Leve,estado
+dataset/Leve/Image955.png,Leve,estado
+dataset/Leve/Image957.png,Leve,estado
+dataset/Leve/Image965.png,Leve,estado
+dataset/Leve/Image969.png,Leve,estado
+dataset/Leve/Image971.png,Leve,estado
+dataset/Leve/Image973.png,Leve,estado
+dataset/Leve/Image975.png,Leve,estado
+dataset/Leve/Image991.png,Leve,estado
+dataset/Leve/Image993.png,Leve,estado
+dataset/Leve/Image995.png,Leve,estado
+dataset/Podrido/Image1 (3).png,Podrido,estado
+dataset/Podrido/Image1001 (2).png,Podrido,estado
+dataset/Podrido/Image101.png,Podrido,estado
+dataset/Podrido/Image1013 (2).png,Podrido,estado
+dataset/Podrido/Image1017 (2).png,Podrido,estado
+dataset/Podrido/Image1019 (2).png,Podrido,estado
+dataset/Podrido/Image103 (2).png,Podrido,estado
+dataset/Podrido/Image1039 (2).png,Podrido,estado
+dataset/Podrido/Image1041 (2).png,Podrido,estado
+dataset/Podrido/Image1043 (2).png,Podrido,estado
+dataset/Podrido/Image1047 (2).png,Podrido,estado
+dataset/Podrido/Image1053 (2).png,Podrido,estado
+dataset/Podrido/Image1069 (2).png,Podrido,estado
+dataset/Podrido/Image107.png,Podrido,estado
+dataset/Podrido/Image1073 (2).png,Podrido,estado
+dataset/Podrido/Image1081 (2).png,Podrido,estado
+dataset/Podrido/Image109 (2).png,Podrido,estado
+dataset/Podrido/Image1105 (2).png,Podrido,estado
+dataset/Podrido/Image1125 (2).png,Podrido,estado
+dataset/Podrido/Image1129.png,Podrido,estado
+dataset/Podrido/Image113 (2).png,Podrido,estado
+dataset/Podrido/Image1135.png,Podrido,estado
+dataset/Podrido/Image115.png,Podrido,estado
+dataset/Podrido/Image1151.png,Podrido,estado
+dataset/Podrido/Image1157.png,Podrido,estado
+dataset/Podrido/Image1169.png,Podrido,estado
+dataset/Podrido/Image1171.png,Podrido,estado
+dataset/Podrido/Image1177.png,Podrido,estado
+dataset/Podrido/Image1179.png,Podrido,estado
+dataset/Podrido/Image1181.png,Podrido,estado
+dataset/Podrido/Image1189.png,Podrido,estado
+dataset/Podrido/Image1191.png,Podrido,estado
+dataset/Podrido/Image1201 (2).png,Podrido,estado
+dataset/Podrido/Image121.png,Podrido,estado
+dataset/Podrido/Image1217 (2).png,Podrido,estado
+dataset/Podrido/Image1229 (2).png,Podrido,estado
+dataset/Podrido/Image1233 (2).png,Podrido,estado
+dataset/Podrido/Image1237 (2).png,Podrido,estado
+dataset/Podrido/Image1245 (2).png,Podrido,estado
+dataset/Podrido/Image1255 (2).png,Podrido,estado
+dataset/Podrido/Image1257 (2).png,Podrido,estado
+dataset/Podrido/Image1259 (2).png,Podrido,estado
+dataset/Podrido/Image1281 (2).png,Podrido,estado
+dataset/Podrido/Image1293.png,Podrido,estado
+dataset/Podrido/Image1295.png,Podrido,estado
+dataset/Podrido/Image1299.png,Podrido,estado
+dataset/Podrido/Image1305.png,Podrido,estado
+dataset/Podrido/Image1309.png,Podrido,estado
+dataset/Podrido/Image131 (2).png,Podrido,estado
+dataset/Podrido/Image1327.png,Podrido,estado
+dataset/Podrido/Image1335.png,Podrido,estado
+dataset/Podrido/Image1341.png,Podrido,estado
+dataset/Podrido/Image1343.png,Podrido,estado
+dataset/Podrido/Image1347.png,Podrido,estado
+dataset/Podrido/Image1367.png,Podrido,estado
+dataset/Podrido/Image1371.png,Podrido,estado
+dataset/Podrido/Image1377.png,Podrido,estado
+dataset/Podrido/Image1387.png,Podrido,estado
+dataset/Podrido/Image139 (2).png,Podrido,estado
+dataset/Podrido/Image1413.png,Podrido,estado
+dataset/Podrido/Image1417.png,Podrido,estado
+dataset/Podrido/Image1419.png,Podrido,estado
+dataset/Podrido/Image1425.png,Podrido,estado
+dataset/Podrido/Image1461.png,Podrido,estado
+dataset/Podrido/Image1477.png,Podrido,estado
+dataset/Podrido/Image1481.png,Podrido,estado
+dataset/Podrido/Image149 (2).png,Podrido,estado
+dataset/Podrido/Image1491.png,Podrido,estado
+dataset/Podrido/Image1513.png,Podrido,estado
+dataset/Podrido/Image1519.png,Podrido,estado
+dataset/Podrido/Image1541.png,Podrido,estado
+dataset/Podrido/Image1561.png,Podrido,estado
+dataset/Podrido/Image157 (2).png,Podrido,estado
+dataset/Podrido/Image1573.png,Podrido,estado
+dataset/Podrido/Image1599.png,Podrido,estado
+dataset/Podrido/Image1601.png,Podrido,estado
+dataset/Podrido/Image1613 (2).png,Podrido,estado
+dataset/Podrido/Image1625.png,Podrido,estado
+dataset/Podrido/Image1627 (2).png,Podrido,estado
+dataset/Podrido/Image163 (2).png,Podrido,estado
+dataset/Podrido/Image1633 (2).png,Podrido,estado
+dataset/Podrido/Image1633.png,Podrido,estado
+dataset/Podrido/Image1635 (2).png,Podrido,estado
+dataset/Podrido/Image1635.png,Podrido,estado
+dataset/Podrido/Image1641.png,Podrido,estado
+dataset/Podrido/Image1659 (2).png,Podrido,estado
+dataset/Podrido/Image1663 (2).png,Podrido,estado
+dataset/Podrido/Image1667 (2).png,Podrido,estado
+dataset/Podrido/Image167 (2).png,Podrido,estado
+dataset/Podrido/Image1671.png,Podrido,estado
+dataset/Podrido/Image1675 (2).png,Podrido,estado
+dataset/Podrido/Image17.png,Podrido,estado
+dataset/Podrido/Image1869.png,Podrido,estado
+dataset/Podrido/Image1873.png,Podrido,estado
+dataset/Podrido/Image1879.png,Podrido,estado
+dataset/Podrido/Image1881.png,Podrido,estado
+dataset/Podrido/Image1917.png,Podrido,estado
+dataset/Podrido/Image193 (2).png,Podrido,estado
+dataset/Podrido/Image1939.png,Podrido,estado
+dataset/Podrido/Image1941.png,Podrido,estado
+dataset/Podrido/Image1945.png,Podrido,estado
+dataset/Podrido/Image1965.png,Podrido,estado
+dataset/Podrido/Image1981.png,Podrido,estado
+dataset/Podrido/Image1997.png,Podrido,estado
+dataset/Podrido/Image2013.png,Podrido,estado
+dataset/Podrido/Image2035.png,Podrido,estado
+dataset/Podrido/Image2049.png,Podrido,estado
+dataset/Podrido/Image2055.png,Podrido,estado
+dataset/Podrido/Image2063.png,Podrido,estado
+dataset/Podrido/Image2077.png,Podrido,estado
+dataset/Podrido/Image2089.png,Podrido,estado
+dataset/Podrido/Image2093.png,Podrido,estado
+dataset/Podrido/Image2105.png,Podrido,estado
+dataset/Podrido/Image2145.png,Podrido,estado
+dataset/Podrido/Image2151.png,Podrido,estado
+dataset/Podrido/Image2177.png,Podrido,estado
+dataset/Podrido/Image2179.png,Podrido,estado
+dataset/Podrido/Image2201.png,Podrido,estado
+dataset/Podrido/Image2209.png,Podrido,estado
+dataset/Podrido/Image2213.png,Podrido,estado
+dataset/Podrido/Image2227.png,Podrido,estado
+dataset/Podrido/Image2229.png,Podrido,estado
+dataset/Podrido/Image2249.png,Podrido,estado
+dataset/Podrido/Image225 (2).png,Podrido,estado
+dataset/Podrido/Image2255.png,Podrido,estado
+dataset/Podrido/Image2257.png,Podrido,estado
+dataset/Podrido/Image2277.png,Podrido,estado
+dataset/Podrido/Image2279.png,Podrido,estado
+dataset/Podrido/Image229 (3).png,Podrido,estado
+dataset/Podrido/Image2291.png,Podrido,estado
+dataset/Podrido/Image2293.png,Podrido,estado
+dataset/Podrido/Image2297.png,Podrido,estado
+dataset/Podrido/Image2301.png,Podrido,estado
+dataset/Podrido/Image2305.png,Podrido,estado
+dataset/Podrido/Image2317.png,Podrido,estado
+dataset/Podrido/Image233 (2).png,Podrido,estado
+dataset/Podrido/Image2339.png,Podrido,estado
+dataset/Podrido/Image2343.png,Podrido,estado
+dataset/Podrido/Image2387.png,Podrido,estado
+dataset/Podrido/Image239 (3).png,Podrido,estado
+dataset/Podrido/Image241 (3).png,Podrido,estado
+dataset/Podrido/Image255 (4).png,Podrido,estado
+dataset/Podrido/Image261 (3).png,Podrido,estado
+dataset/Podrido/Image275 (3).png,Podrido,estado
+dataset/Podrido/Image279 (3).png,Podrido,estado
+dataset/Podrido/Image281 (3).png,Podrido,estado
+dataset/Podrido/Image281 (4).png,Podrido,estado
+dataset/Podrido/Image283 (4).png,Podrido,estado
+dataset/Podrido/Image299 (4).png,Podrido,estado
+dataset/Podrido/Image3 (3).png,Podrido,estado
+dataset/Podrido/Image31 (2).png,Podrido,estado
+dataset/Podrido/Image31.png,Podrido,estado
+dataset/Podrido/Image311 (4).png,Podrido,estado
+dataset/Podrido/Image321 (4).png,Podrido,estado
+dataset/Podrido/Image341 (4).png,Podrido,estado
+dataset/Podrido/Image345 (4).png,Podrido,estado
+dataset/Podrido/Image347.png,Podrido,estado
+dataset/Podrido/Image355.png,Podrido,estado
+dataset/Podrido/Image363.png,Podrido,estado
+dataset/Podrido/Image3701.png,Podrido,estado
+dataset/Podrido/Image371.png,Podrido,estado
+dataset/Podrido/Image3713.png,Podrido,estado
+dataset/Podrido/Image375.png,Podrido,estado
+dataset/Podrido/Image3759.png,Podrido,estado
+dataset/Podrido/Image377 (3).png,Podrido,estado
+dataset/Podrido/Image3781.png,Podrido,estado
+dataset/Podrido/Image3787.png,Podrido,estado
+dataset/Podrido/Image3793.png,Podrido,estado
+dataset/Podrido/Image3817.png,Podrido,estado
+dataset/Podrido/Image3835.png,Podrido,estado
+dataset/Podrido/Image3839.png,Podrido,estado
+dataset/Podrido/Image3845.png,Podrido,estado
+dataset/Podrido/Image3849.png,Podrido,estado
+dataset/Podrido/Image3859.png,Podrido,estado
+dataset/Podrido/Image387.png,Podrido,estado
+dataset/Podrido/Image3883.png,Podrido,estado
+dataset/Podrido/Image3885.png,Podrido,estado
+dataset/Podrido/Image3887.png,Podrido,estado
+dataset/Podrido/Image389 (3).png,Podrido,estado
+dataset/Podrido/Image3907.png,Podrido,estado
+dataset/Podrido/Image391.png,Podrido,estado
+dataset/Podrido/Image3911.png,Podrido,estado
+dataset/Podrido/Image3917.png,Podrido,estado
+dataset/Podrido/Image3923.png,Podrido,estado
+dataset/Podrido/Image3925.png,Podrido,estado
+dataset/Podrido/Image3927.png,Podrido,estado
+dataset/Podrido/Image3933.png,Podrido,estado
+dataset/Podrido/Image3955.png,Podrido,estado
+dataset/Podrido/Image3961.png,Podrido,estado
+dataset/Podrido/Image3971.png,Podrido,estado
+dataset/Podrido/Image3973.png,Podrido,estado
+dataset/Podrido/Image3981.png,Podrido,estado
+dataset/Podrido/Image3985.png,Podrido,estado
+dataset/Podrido/Image399.png,Podrido,estado
+dataset/Podrido/Image3995.png,Podrido,estado
+dataset/Podrido/Image3997.png,Podrido,estado
+dataset/Podrido/Image4003.png,Podrido,estado
+dataset/Podrido/Image401.png,Podrido,estado
+dataset/Podrido/Image4017.png,Podrido,estado
+dataset/Podrido/Image4025.png,Podrido,estado
+dataset/Podrido/Image405 (3).png,Podrido,estado
+dataset/Podrido/Image409 (3).png,Podrido,estado
+dataset/Podrido/Image41.png,Podrido,estado
+dataset/Podrido/Image417 (3).png,Podrido,estado
+dataset/Podrido/Image4173.png,Podrido,estado
+dataset/Podrido/Image4175.png,Podrido,estado
+dataset/Podrido/Image4187.png,Podrido,estado
+dataset/Podrido/Image4219.png,Podrido,estado
+dataset/Podrido/Image4243.png,Podrido,estado
+dataset/Podrido/Image4263.png,Podrido,estado
+dataset/Podrido/Image427.png,Podrido,estado
+dataset/Podrido/Image4271.png,Podrido,estado
+dataset/Podrido/Image4279.png,Podrido,estado
+dataset/Podrido/Image4281.png,Podrido,estado
+dataset/Podrido/Image429.png,Podrido,estado
+dataset/Podrido/Image4293.png,Podrido,estado
+dataset/Podrido/Image43.png,Podrido,estado
+dataset/Podrido/Image4323.png,Podrido,estado
+dataset/Podrido/Image4327.png,Podrido,estado
+dataset/Podrido/Image435.png,Podrido,estado
+dataset/Podrido/Image4363.png,Podrido,estado
+dataset/Podrido/Image4367.png,Podrido,estado
+dataset/Podrido/Image4381.png,Podrido,estado
+dataset/Podrido/Image439.png,Podrido,estado
+dataset/Podrido/Image4401.png,Podrido,estado
+dataset/Podrido/Image4407.png,Podrido,estado
+dataset/Podrido/Image4413.png,Podrido,estado
+dataset/Podrido/Image4425.png,Podrido,estado
+dataset/Podrido/Image4429.png,Podrido,estado
+dataset/Podrido/Image4433.png,Podrido,estado
+dataset/Podrido/Image451 (2).png,Podrido,estado
+dataset/Podrido/Image467.png,Podrido,estado
+dataset/Podrido/Image469.png,Podrido,estado
+dataset/Podrido/Image471 (2).png,Podrido,estado
+dataset/Podrido/Image483 (2).png,Podrido,estado
+dataset/Podrido/Image49 (2).png,Podrido,estado
+dataset/Podrido/Image49.png,Podrido,estado
+dataset/Podrido/Image495.png,Podrido,estado
+dataset/Podrido/Image505.png,Podrido,estado
+dataset/Podrido/Image51 (2).png,Podrido,estado
+dataset/Podrido/Image511.png,Podrido,estado
+dataset/Podrido/Image515.png,Podrido,estado
+dataset/Podrido/Image555.png,Podrido,estado
+dataset/Podrido/Image57.png,Podrido,estado
+dataset/Podrido/Image577.png,Podrido,estado
+dataset/Podrido/Image581.png,Podrido,estado
+dataset/Podrido/Image597.png,Podrido,estado
+dataset/Podrido/Image605.png,Podrido,estado
+dataset/Podrido/Image607.png,Podrido,estado
+dataset/Podrido/Image633.png,Podrido,estado
+dataset/Podrido/Image643.png,Podrido,estado
+dataset/Podrido/Image649.png,Podrido,estado
+dataset/Podrido/Image67 (2).png,Podrido,estado
+dataset/Podrido/Image679.png,Podrido,estado
+dataset/Podrido/Image685.png,Podrido,estado
+dataset/Podrido/Image69 (2).png,Podrido,estado
+dataset/Podrido/Image693.png,Podrido,estado
+dataset/Podrido/Image707.png,Podrido,estado
+dataset/Podrido/Image73.png,Podrido,estado
+dataset/Podrido/Image737.png,Podrido,estado
+dataset/Podrido/Image743.png,Podrido,estado
+dataset/Podrido/Image75.png,Podrido,estado
+dataset/Podrido/Image83.png,Podrido,estado
+dataset/Podrido/Image85 (2).png,Podrido,estado
+dataset/Podrido/Image87.png,Podrido,estado
+dataset/Podrido/Image89.png,Podrido,estado
+dataset/Podrido/Image93.png,Podrido,estado
+dataset/Recien/Image1 (22).png,Recien,estado
+dataset/Recien/Image1 (6).png,Recien,estado
+dataset/Recien/Image1 (7).png,Recien,estado
+dataset/Recien/Image101 (19).png,Recien,estado
+dataset/Recien/Image103 (15).png,Recien,estado
+dataset/Recien/Image103 (3).png,Recien,estado
+dataset/Recien/Image103 (5).png,Recien,estado
+dataset/Recien/Image105 (4).png,Recien,estado
+dataset/Recien/Image105 (7).png,Recien,estado
+dataset/Recien/Image107 (5).png,Recien,estado
+dataset/Recien/Image109 (14).png,Recien,estado
+dataset/Recien/Image109 (7).png,Recien,estado
+dataset/Recien/Image11 (15).png,Recien,estado
+dataset/Recien/Image11 (23).png,Recien,estado
+dataset/Recien/Image111 (10).png,Recien,estado
+dataset/Recien/Image113 (5).png,Recien,estado
+dataset/Recien/Image115 (3).png,Recien,estado
+dataset/Recien/Image115 (4).png,Recien,estado
+dataset/Recien/Image117 (3).png,Recien,estado
+dataset/Recien/Image117 (5).png,Recien,estado
+dataset/Recien/Image119 (13).png,Recien,estado
+dataset/Recien/Image119 (4).png,Recien,estado
+dataset/Recien/Image119 (5).png,Recien,estado
+dataset/Recien/Image121 (13).png,Recien,estado
+dataset/Recien/Image123 (13).png,Recien,estado
+dataset/Recien/Image123 (5).png,Recien,estado
+dataset/Recien/Image125 (11).png,Recien,estado
+dataset/Recien/Image127 (4).png,Recien,estado
+dataset/Recien/Image13 (19).png,Recien,estado
+dataset/Recien/Image13 (8).png,Recien,estado
+dataset/Recien/Image131 (10).png,Recien,estado
+dataset/Recien/Image131 (14).png,Recien,estado
+dataset/Recien/Image131 (3).png,Recien,estado
+dataset/Recien/Image131 (5).png,Recien,estado
+dataset/Recien/Image133 (11).png,Recien,estado
+dataset/Recien/Image133 (9).png,Recien,estado
+dataset/Recien/Image1359 (2).png,Recien,estado
+dataset/Recien/Image1363.png,Recien,estado
+dataset/Recien/Image1369 (2).png,Recien,estado
+dataset/Recien/Image137 (4).png,Recien,estado
+dataset/Recien/Image137 (9).png,Recien,estado
+dataset/Recien/Image1377.png,Recien,estado
+dataset/Recien/Image1379 (2).png,Recien,estado
+dataset/Recien/Image1383 (2).png,Recien,estado
+dataset/Recien/Image1395.png,Recien,estado
+dataset/Recien/Image1403.png,Recien,estado
+dataset/Recien/Image1409 (2).png,Recien,estado
+dataset/Recien/Image141 (3).png,Recien,estado
+dataset/Recien/Image1415.png,Recien,estado
+dataset/Recien/Image1417 (2).png,Recien,estado
+dataset/Recien/Image1425 (2).png,Recien,estado
+dataset/Recien/Image143 (11).png,Recien,estado
+dataset/Recien/Image143.png,Recien,estado
+dataset/Recien/Image1433 (2).png,Recien,estado
+dataset/Recien/Image1435.png,Recien,estado
+dataset/Recien/Image1443 (2).png,Recien,estado
+dataset/Recien/Image1447 (2).png,Recien,estado
+dataset/Recien/Image145 (10).png,Recien,estado
+dataset/Recien/Image145 (11).png,Recien,estado
+dataset/Recien/Image1453 (2).png,Recien,estado
+dataset/Recien/Image1457.png,Recien,estado
+dataset/Recien/Image1461.png,Recien,estado
+dataset/Recien/Image1467 (2).png,Recien,estado
+dataset/Recien/Image147 (7).png,Recien,estado
+dataset/Recien/Image1473 (2).png,Recien,estado
+dataset/Recien/Image1477 (2).png,Recien,estado
+dataset/Recien/Image1479 (2).png,Recien,estado
+dataset/Recien/Image1487 (2).png,Recien,estado
+dataset/Recien/Image1489 (2).png,Recien,estado
+dataset/Recien/Image1495 (2).png,Recien,estado
+dataset/Recien/Image15 (15).png,Recien,estado
+dataset/Recien/Image15 (19).png,Recien,estado
+dataset/Recien/Image15 (21).png,Recien,estado
+dataset/Recien/Image15 (3).png,Recien,estado
+dataset/Recien/Image151 (11).png,Recien,estado
+dataset/Recien/Image151 (7).png,Recien,estado
+dataset/Recien/Image155 (10).png,Recien,estado
+dataset/Recien/Image155 (11).png,Recien,estado
+dataset/Recien/Image155.png,Recien,estado
+dataset/Recien/Image157 (13).png,Recien,estado
+dataset/Recien/Image157 (3).png,Recien,estado
+dataset/Recien/Image159 (10).png,Recien,estado
+dataset/Recien/Image161.png,Recien,estado
+dataset/Recien/Image163 (14).png,Recien,estado
+dataset/Recien/Image163 (5).png,Recien,estado
+dataset/Recien/Image167 (13).png,Recien,estado
+dataset/Recien/Image167 (3).png,Recien,estado
+dataset/Recien/Image169 (11).png,Recien,estado
+dataset/Recien/Image169 (4).png,Recien,estado
+dataset/Recien/Image169 (7).png,Recien,estado
+dataset/Recien/Image17 (22).png,Recien,estado
+dataset/Recien/Image17 (9).png,Recien,estado
+dataset/Recien/Image171 (7).png,Recien,estado
+dataset/Recien/Image173 (10).png,Recien,estado
+dataset/Recien/Image173 (13).png,Recien,estado
+dataset/Recien/Image173 (9).png,Recien,estado
+dataset/Recien/Image175 (11).png,Recien,estado
+dataset/Recien/Image175 (14).png,Recien,estado
+dataset/Recien/Image175 (9).png,Recien,estado
+dataset/Recien/Image179 (11).png,Recien,estado
+dataset/Recien/Image179 (4).png,Recien,estado
+dataset/Recien/Image179 (7).png,Recien,estado
+dataset/Recien/Image181 (14).png,Recien,estado
+dataset/Recien/Image181 (5).png,Recien,estado
+dataset/Recien/Image183 (7).png,Recien,estado
+dataset/Recien/Image185 (10).png,Recien,estado
+dataset/Recien/Image185 (5).png,Recien,estado
+dataset/Recien/Image185 (9).png,Recien,estado
+dataset/Recien/Image185.png,Recien,estado
+dataset/Recien/Image187 (14).png,Recien,estado
+dataset/Recien/Image187 (4).png,Recien,estado
+dataset/Recien/Image189 (13).png,Recien,estado
+dataset/Recien/Image189 (4).png,Recien,estado
+dataset/Recien/Image189.png,Recien,estado
+dataset/Recien/Image19 (15).png,Recien,estado
+dataset/Recien/Image19 (3).png,Recien,estado
+dataset/Recien/Image19 (9).png,Recien,estado
+dataset/Recien/Image191 (13).png,Recien,estado
+dataset/Recien/Image193 (11).png,Recien,estado
+dataset/Recien/Image195 (5).png,Recien,estado
+dataset/Recien/Image195 (7).png,Recien,estado
+dataset/Recien/Image195.png,Recien,estado
+dataset/Recien/Image197 (3).png,Recien,estado
+dataset/Recien/Image197 (4).png,Recien,estado
+dataset/Recien/Image199 (13).png,Recien,estado
+dataset/Recien/Image199 (14).png,Recien,estado
+dataset/Recien/Image199 (4).png,Recien,estado
+dataset/Recien/Image199 (9).png,Recien,estado
+dataset/Recien/Image201 (7).png,Recien,estado
+dataset/Recien/Image201 (9).png,Recien,estado
+dataset/Recien/Image203 (10).png,Recien,estado
+dataset/Recien/Image203 (13).png,Recien,estado
+dataset/Recien/Image203 (3).png,Recien,estado
+dataset/Recien/Image205 (5).png,Recien,estado
+dataset/Recien/Image205 (9).png,Recien,estado
+dataset/Recien/Image207 (14).png,Recien,estado
+dataset/Recien/Image207 (7).png,Recien,estado
+dataset/Recien/Image209 (11).png,Recien,estado
+dataset/Recien/Image209 (4).png,Recien,estado
+dataset/Recien/Image209.png,Recien,estado
+dataset/Recien/Image21 (18).png,Recien,estado
+dataset/Recien/Image21 (19).png,Recien,estado
+dataset/Recien/Image21 (21).png,Recien,estado
+dataset/Recien/Image21 (22).png,Recien,estado
+dataset/Recien/Image211 (10).png,Recien,estado
+dataset/Recien/Image211 (11).png,Recien,estado
+dataset/Recien/Image213 (11).png,Recien,estado
+dataset/Recien/Image213 (3).png,Recien,estado
+dataset/Recien/Image213 (4).png,Recien,estado
+dataset/Recien/Image213 (7).png,Recien,estado
+dataset/Recien/Image215 (14).png,Recien,estado
+dataset/Recien/Image215 (4).png,Recien,estado
+dataset/Recien/Image215 (9).png,Recien,estado
+dataset/Recien/Image217 (10).png,Recien,estado
+dataset/Recien/Image219 (14).png,Recien,estado
+dataset/Recien/Image219 (5).png,Recien,estado
+dataset/Recien/Image219 (7).png,Recien,estado
+dataset/Recien/Image221.png,Recien,estado
+dataset/Recien/Image223 (3).png,Recien,estado
+dataset/Recien/Image225 (11).png,Recien,estado
+dataset/Recien/Image225 (3).png,Recien,estado
+dataset/Recien/Image225 (7).png,Recien,estado
+dataset/Recien/Image229 (10).png,Recien,estado
+dataset/Recien/Image229.png,Recien,estado
+dataset/Recien/Image23 (19).png,Recien,estado
+dataset/Recien/Image23 (21).png,Recien,estado
+dataset/Recien/Image23 (23).png,Recien,estado
+dataset/Recien/Image231 (5).png,Recien,estado
+dataset/Recien/Image233 (5).png,Recien,estado
+dataset/Recien/Image233 (8).png,Recien,estado
+dataset/Recien/Image233 (9).png,Recien,estado
+dataset/Recien/Image233.png,Recien,estado
+dataset/Recien/Image245 (3).png,Recien,estado
+dataset/Recien/Image245 (5).png,Recien,estado
+dataset/Recien/Image25 (12).png,Recien,estado
+dataset/Recien/Image251.png,Recien,estado
+dataset/Recien/Image261.png,Recien,estado
+dataset/Recien/Image263 (4).png,Recien,estado
+dataset/Recien/Image269.png,Recien,estado
+dataset/Recien/Image27 (12).png,Recien,estado
+dataset/Recien/Image27.png,Recien,estado
+dataset/Recien/Image271.png,Recien,estado
+dataset/Recien/Image273.png,Recien,estado
+dataset/Recien/Image275 (3).png,Recien,estado
+dataset/Recien/Image275 (4).png,Recien,estado
+dataset/Recien/Image277 (3).png,Recien,estado
+dataset/Recien/Image277.png,Recien,estado
+dataset/Recien/Image281 (3).png,Recien,estado
+dataset/Recien/Image281 (4).png,Recien,estado
+dataset/Recien/Image283 (4).png,Recien,estado
+dataset/Recien/Image285.png,Recien,estado
+dataset/Recien/Image289 (3).png,Recien,estado
+dataset/Recien/Image29 (5).png,Recien,estado
+dataset/Recien/Image301.png,Recien,estado
+dataset/Recien/Image303 (3).png,Recien,estado
+dataset/Recien/Image309 (3).png,Recien,estado
+dataset/Recien/Image309 (4).png,Recien,estado
+dataset/Recien/Image309.png,Recien,estado
+dataset/Recien/Image311 (3).png,Recien,estado
+dataset/Recien/Image317 (4).png,Recien,estado
+dataset/Recien/Image321.png,Recien,estado
+dataset/Recien/Image323.png,Recien,estado
+dataset/Recien/Image325 (4).png,Recien,estado
+dataset/Recien/Image335 (3).png,Recien,estado
+dataset/Recien/Image337 (3).png,Recien,estado
+dataset/Recien/Image343 (3).png,Recien,estado
+dataset/Recien/Image345 (3).png,Recien,estado
+dataset/Recien/Image347 (3).png,Recien,estado
+dataset/Recien/Image347.png,Recien,estado
+dataset/Recien/Image35.png,Recien,estado
+dataset/Recien/Image355 (4).png,Recien,estado
+dataset/Recien/Image365 (2).png,Recien,estado
+dataset/Recien/Image369.png,Recien,estado
+dataset/Recien/Image37 (5).png,Recien,estado
+dataset/Recien/Image37.png,Recien,estado
+dataset/Recien/Image377 (2).png,Recien,estado
+dataset/Recien/Image377.png,Recien,estado
+dataset/Recien/Image39 (9).png,Recien,estado
+dataset/Recien/Image393.png,Recien,estado
+dataset/Recien/Image397 (2).png,Recien,estado
+dataset/Recien/Image399 (2).png,Recien,estado
+dataset/Recien/Image41 (5).png,Recien,estado
+dataset/Recien/Image41 (7).png,Recien,estado
+dataset/Recien/Image41 (9).png,Recien,estado
+dataset/Recien/Image413 (2).png,Recien,estado
+dataset/Recien/Image413.png,Recien,estado
+dataset/Recien/Image419.png,Recien,estado
+dataset/Recien/Image425.png,Recien,estado
+dataset/Recien/Image43 (9).png,Recien,estado
+dataset/Recien/Image443.png,Recien,estado
+dataset/Recien/Image445 (2).png,Recien,estado
+dataset/Recien/Image45 (4).png,Recien,estado
+dataset/Recien/Image451 (2).png,Recien,estado
+dataset/Recien/Image451.png,Recien,estado
+dataset/Recien/Image47 (3).png,Recien,estado
+dataset/Recien/Image479.png,Recien,estado
+dataset/Recien/Image49 (3).png,Recien,estado
+dataset/Recien/Image497.png,Recien,estado
+dataset/Recien/Image499.png,Recien,estado
+dataset/Recien/Image5 (12).png,Recien,estado
+dataset/Recien/Image5 (5).png,Recien,estado
+dataset/Recien/Image5 (7).png,Recien,estado
+dataset/Recien/Image51 (4).png,Recien,estado
+dataset/Recien/Image51 (5).png,Recien,estado
+dataset/Recien/Image53 (5).png,Recien,estado
+dataset/Recien/Image53 (8).png,Recien,estado
+dataset/Recien/Image57 (7).png,Recien,estado
+dataset/Recien/Image59 (9).png,Recien,estado
+dataset/Recien/Image61 (3).png,Recien,estado
+dataset/Recien/Image61 (5).png,Recien,estado
+dataset/Recien/Image63 (3).png,Recien,estado
+dataset/Recien/Image65 (12).png,Recien,estado
+dataset/Recien/Image67 (5).png,Recien,estado
+dataset/Recien/Image69 (5).png,Recien,estado
+dataset/Recien/Image7 (3).png,Recien,estado
+dataset/Recien/Image71 (3).png,Recien,estado
+dataset/Recien/Image71 (9).png,Recien,estado
+dataset/Recien/Image75 (5).png,Recien,estado
+dataset/Recien/Image77 (8).png,Recien,estado
+dataset/Recien/Image79 (7).png,Recien,estado
+dataset/Recien/Image79.png,Recien,estado
+dataset/Recien/Image83 (3).png,Recien,estado
+dataset/Recien/Image85 (11).png,Recien,estado
+dataset/Recien/Image87 (10).png,Recien,estado
+dataset/Recien/Image87 (8).png,Recien,estado
+dataset/Recien/Image87.png,Recien,estado
+dataset/Recien/Image89 (10).png,Recien,estado
+dataset/Recien/Image89 (4).png,Recien,estado
+dataset/Recien/Image9 (4).png,Recien,estado
+dataset/Recien/Image9 (7).png,Recien,estado
+dataset/Recien/Image93 (10).png,Recien,estado
+dataset/Recien/Image93 (5).png,Recien,estado
+dataset/Recien/Image95 (11).png,Recien,estado
+dataset/Recien/Image95 (5).png,Recien,estado
+dataset/Recien/Image95 (8).png,Recien,estado
+dataset/Recien/Image99 (10).png,Recien,estado
+muestra_fruits360/Training/Apple 10/r1_308_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Apple 5/r0_69_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Apple 6/r0_89_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Apple 8/r1_205_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Apple Crimson Snow 1/r_257_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Apple Golden 3/r_127_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Apple Red 2/r_127_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Apple Red Yellow 1/r_115_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Apple Red Yellow 2/r2_243_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Apricot 1/r_121_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Avocado Black 1/r1_236_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Avocado Black 2/r1_174_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Avocado Green 1/r1_136_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Banana Lady Finger 1/84_100.jpg,Recien,apariencia
+muestra_fruits360/Training/BlackBerry 3/r1_282_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Blackberry 5/r2_149_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Blueberry 1/88_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cantaloupe 3/r0_89_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Carambola 1/r_260_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Carambola 3/r2_317_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry 1/285_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry 2/r2_19_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry 3/r1_236_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry 4/r1_30_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry 5/r1_30_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry Rainier 3/r2_164_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry Sour 1/r1_178_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry Wax 1/r1_45_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry Wax Black 1/r_131_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry Wax Red 1/57_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry Wax Red 2/r0_298_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry Wax Red 3/r1_12_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cherry Wax Yellow 1/r_114_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Cocos 1/71_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Grape 1/r1_134_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Grape White 2/r_133_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Grape pink 2/r1_46_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Grapefruit Pink 1/r_169_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Grapefruit White 1/286_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Kiwi 1/24_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Limes 1/85_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Mango 1/52_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Mango Red 1/r_103_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Maracuja 1/r_135_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Orange 1/294_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Peach 1/310_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Peach 2/r2_305_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Pear 1/r_132_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Pear Kaiser 1/88_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Pear Williams 1/r_141_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Physalis 1/r_223_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Physalis with Husk 1/r_157_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Pineapple 1/293_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Pineapple Mini 1/88_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Pitahaya Red 1/r_221_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Plum 2/r_10_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Plum 3/r2_78_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Plum 4/r1_78_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Raspberry 1/69_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Raspberry 2/r2_129_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Raspberry 4/r0_282_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Raspberry 5/r0_33_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Strawberry 1/r_16_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Strawberry 2/r0_268_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Strawberry 3/r1_222_100.jpg,Recien,apariencia
+muestra_fruits360/Training/Strawberry Wedge 1/r2_232_100.jpg,Recien,apariencia
+muestra_fruits360/Training/grape pink 3/r1_205_100.jpg,Recien,apariencia
+muestra_fruits360/Training/orange 4/r2_20_100.jpg,Recien,apariencia

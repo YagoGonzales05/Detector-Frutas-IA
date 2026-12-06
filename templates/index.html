@@ -34,6 +34,9 @@ header{max-width:none;margin:0} .hero{border-radius:0} .hero h1 br{display:initi
 }
 
 .brand-symbol {
+    position: relative;
+    line-height: 1;
+    flex: 0 0 36px;
     width: 36px;
     height: 36px;
     display: grid;
@@ -42,10 +45,6 @@ header{max-width:none;margin:0} .hero{border-radius:0} .hero h1 br{display:initi
     background: var(--green);
     color: var(--bg);
     font-size: 20px;
-}
-
-.brand-symbol span {
-    color: #3b773d;
 }
 
 .brand-accent {
@@ -558,7 +557,10 @@ body[data-vista="inicio"] .hero{min-height:calc(100svh - 82px)}
 {% endraw %}</style></head><body data-vista="inicio">
 <div class="portada"><header class="navbar">
         <a href="#inicio" class="brand">
-            <span class="brand-symbol">F<span>✳</span></span>
+            <svg class="brand-symbol" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M10 9h13v4h-8v4h7v4h-7v7h-5z"/>
+                <path stroke="#3b773d" stroke-width="1.4" stroke-linecap="round" d="M28 5v8m-4-4h8m-6.8-2.8 5.6 5.6m0-5.6-5.6 5.6"/>
+            </svg>
             <span>FruitScan<span class="brand-accent">.AI</span></span>
         </a>
 
@@ -631,8 +633,8 @@ body[data-vista="inicio"] .hero{min-height:calc(100svh - 82px)}
                 </div>
                 <div class="visual-caption">01 / INTELLIGENT FOOD SYSTEM</div>
             </div>
-        </section></div><main id="vista-analizador" hidden><h1 id="analizador">Analizador</h1><section class="work"><div class="card"><h2>Fotografía</h2><label class="drop" id="drop"><span id="placeholder"><span class="uploadmark" aria-hidden="true">↑</span><strong>Elige o arrastra una foto</strong><small>JPG, PNG o WEBP</small></span><img id="preview" hidden alt="Fotografía seleccionada"><input id="file" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Elegir o cambiar fotografía"></label><small id="filename"></small><button id="run" class="action" disabled>Analizar fotografía</button><p id="error" role="alert" hidden></p></div>
-<div class="card" aria-live="polite"><h2>Resultado</h2><div class="empty" id="empty"><strong id="status">Esperando una fotografía</strong><p>Verás la fruta identificada y su estado visual.</p></div><div id="readings" hidden><div class="reading"><small>Fruta identificada</small><div class="row"><strong id="fruta"></strong><span class="score" id="frutaScore"></span></div><meter id="frutaMeter" aria-label="Confianza: Fruta identificada" min="0" max="100"></meter></div><div class="reading"><small>Estado visual</small><div class="row"><strong id="estado"></strong><span class="score" id="estadoScore"></span></div><meter id="estadoMeter" aria-label="Confianza: Estado visual" min="0" max="100"></meter></div><p class="note">La confianza indica la puntuación de cada modelo. Una fruta fuera del catálogo también puede recibir una etiqueta. El estado describe su apariencia.</p></div></div></section>
+        </section></div><main id="vista-analizador" hidden><h1 id="analizador">Analizador</h1><section class="work"><div class="card"><h2>Fotografía</h2><label class="drop" id="drop"><span id="placeholder"><span class="uploadmark" aria-hidden="true">↑</span><strong>Elige o arrastra una foto</strong><small>JPG, PNG o WEBP</small></span><img id="preview" hidden alt="Fotografía seleccionada"><input id="file" type="file" accept="image/jpeg,image/png,image/webp,image/gif" aria-label="Elegir o cambiar fotografía"></label><small id="filename"></small><button id="run" class="action" disabled>Analizar fotografía</button><p id="error" role="alert" hidden></p></div>
+<div class="card" aria-live="polite"><h2>Resultado</h2><div class="empty" id="empty"><strong id="status">Esperando una fotografía</strong></div><div id="readings" hidden><div class="reading"><small>Fruta identificada</small><div class="row"><strong id="fruta"></strong><span class="score" id="frutaScore"></span></div><meter id="frutaMeter" aria-label="Confianza: Fruta identificada" min="0" max="100"></meter></div><div class="reading"><small>Estado visual</small><div class="row"><strong id="estado"></strong><span class="score" id="estadoScore"></span></div><meter id="estadoMeter" aria-label="Confianza: Estado visual" min="0" max="100"></meter></div><p class="note">El porcentaje resume los puntajes del modelo para las vistas usadas. Si la identificación es incierta, prueba con una sola fruta, bien iluminada y sobre un fondo liso. Recién indica apariencia sana. Leve indica algunas manchas localizadas. Podrido indica moho visible o manchado extenso.</p></div></div></section>
 <details id="catalogo"><summary>Catálogo · {{ catalogo | length }} alimentos</summary><div class="tags">{% for fruta in catalogo %}<span>{{ fruta }}</span>{% endfor %}</div></details></main><section class="technology-section" id="tecnologia" hidden>
             <div class="section-intro">
                 <div>
@@ -647,7 +649,7 @@ body[data-vista="inicio"] .hero{min-height:calc(100svh - 82px)}
                     <div class="tech-icon">◈</div>
                     <span class="tech-index">MODEL 01</span>
                     <h3>Identificación</h3>
-                    <p>Identifica el tipo de alimento con un clasificador entrenado sobre características de MobileNetV2.</p>
+                    <p>El sistema comprueba la textura de la imagen. MobileNetV2 extrae rasgos de la fruta y el clasificador los compara con las 36 categorías. Las referencias visuales ayudan a confirmar la especie.</p>
                     <span class="tech-footer">MobileNetV2 · Fruits-360</span>
                 </article>
 
@@ -655,7 +657,7 @@ body[data-vista="inicio"] .hero{min-height:calc(100svh - 82px)}
                     <div class="tech-icon">⌬</div>
                     <span class="tech-index">MODEL 02</span>
                     <h3>Estado visual</h3>
-                    <p>Evalúa la apariencia del alimento y lo clasifica en tres categorías visuales.</p>
+                    <p>Una segunda red evalúa la fruta identificada. Combina la vista completa con el objeto centrado y cinco recortes de la superficie para distinguir Recién, Leve y Podrido.</p>
                     <span class="tech-footer">Deep Learning · Custom Dataset</span>
                 </article>
 
@@ -673,7 +675,7 @@ const el=id=>document.getElementById(id);
 let current=null, previewURL=null, version=0;
 function error(message){el('error').textContent=message;el('error').hidden=!message}
 function selectPhoto(file){
- if(!file || !/\.(jpe?g|png|webp)$/i.test(file.name)){error('Elige una imagen JPG, PNG o WEBP.');return false}
+ if(!file || !/\.(jpe?g|png|webp|gif)$/i.test(file.name)){version++;current=null;el('readings').hidden=true;el('empty').hidden=false;el('status').textContent='Formato no admitido';el('run').disabled=true;error('Elige una fotografía JPG, PNG o WEBP.');return false}
  version++;current=file;error('');if(previewURL)URL.revokeObjectURL(previewURL);
  previewURL=URL.createObjectURL(file);el('preview').src=previewURL;el('preview').hidden=false;el('placeholder').hidden=true;
  el('filename').textContent=file.name+' · Pulsa la foto para cambiarla.';el('readings').hidden=true;el('empty').hidden=false;el('status').textContent='Fotografía lista';el('run').disabled=false;el('run').textContent='Analizar fotografía';return true
@@ -685,8 +687,14 @@ async function analyze(){
  try{
   const response=await fetch('/analizar',{method:'POST',body:data});const result=await response.json();
   if(token!==version)return;if(!response.ok)throw Error(result.error || 'No se pudo analizar la imagen.');
+  if(result.aviso){
+   el('readings').hidden=true;el('empty').hidden=false;
+   el('status').textContent='Fotografía no admitida';error(result.aviso);return;
+  }
   for(const key of ['fruta','estado']){
-   const score=result['confianza_'+key];el(key).textContent=result[key]==='Recien'?'Recién':result[key];el(key+'Score').textContent=score.toLocaleString('es-PE')+' %';el(key+'Meter').value=score;
+   const score=result['confianza_'+key];el(key).textContent=result[key]==='Recien'?'Recién':result[key];el(key+'Score').textContent=score == null ? '' : score.toLocaleString('es-PE')+' %';
+   el(key+'Meter').hidden=score == null;
+   if(score != null)el(key+'Meter').value=score;
   }
   el('empty').hidden=true;el('readings').hidden=false;
  }catch(e){if(token===version){error(e.message);el('status').textContent='Análisis pendiente'}}
