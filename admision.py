@@ -21,11 +21,9 @@ def compatible(vectores, clase):
         return False
     apoyo = misma.max(axis=1)
     ajeno = (x @ negativos.T).max(axis=1)
-    if np.any((ajeno > .55) & (ajeno > apoyo + .025)):
+        if np.any((ajeno > .55) & (ajeno > apoyo + .025)):
         return False
     return bool(np.any((apoyo >= .46) & (apoyo >= similitudes.max(axis=1) - .14)))
-
-
 def consenso_catalogo(vectores, similitud_minima=.78, margen_minimo=.075):
     """Rescata una identificación si dos vistas se parecen claramente a la misma fruta."""
     centro, referencias, etiquetas, negativos = banco()
