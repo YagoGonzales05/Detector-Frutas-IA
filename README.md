@@ -1,40 +1,307 @@
-# FruitScan AI
 
-## Abrir en Windows
+# FruitScan AI 🍎
 
-Extrae toda la carpeta y abre `ABRIR_FRUITSCAN.cmd` con Python 3.12 instalado. El programa prepara el entorno de Python en el primer arranque y abre la aplicación Flask en el navegador. La carpeta `publicar` contiene la variante Lite con el mismo catálogo y las mismas reglas de análisis.
+Sistema de visión artificial para la identificación de frutas y la clasificación de su estado visual mediante aprendizaje automático y redes neuronales convolucionales.
 
-## Qué reconoce
+**Universidad Nacional de Ingeniería**  
+Facultad de Ciencias | Ingeniería Física  
+Proyecto del curso de Python para Ingeniería Física
 
-El catálogo tiene 36 tipos. Una foto admitida recibe un tipo y un estado visual. **Recién** significa apariencia sana. **Leve** corresponde a algunas manchas localizadas. **Podrido** corresponde a moho visible o a manchado extenso. El color natural de la cáscara, como el marrón del coco seco, forma parte de la apariencia propia de la especie.
+## 1. Descripción del proyecto
 
-## Cómo funciona
+FruitScan AI es una aplicación web que analiza fotografías mediante dos modelos de inteligencia artificial:
 
-1. `analisis_visual.py` lee la fotografía, corrige la orientación y compone las transparencias sobre blanco. La presencia de varios fotogramas produce un aviso. Un filtro aprendido de textura examina el interior del objeto para detectar ilustraciones. El filtro se ajustó con 3.150 vistas fotográficas y 1.179 vistas de gráficos, iconos y formas dibujadas.
-2. El identificador MobileNetV2 representa cada vista mediante 1.280 características. Su clasificador propone una especie. El programa contrasta esa propuesta con referencias de las especies y con referencias ajenas. Puede analizar el objeto centrado sobre un fondo uniforme de distintos colores o comprobar si los recortes coinciden en la misma especie. Una entrada rechazada recibe un aviso y se omiten ambos resultados.
-3. El segundo MobileNetV2 tiene una cabeza reajustada con etiquetas de apariencia. Se combinaron las etiquetas de la colección, lecturas visuales revisadas y ejemplos de apoyo sintéticos. Se excluyeron del nuevo ajuste las rutas reservadas y las copias exactas identificadas. Para cada foto admitida se ponderan la imagen completa (40 %), el objeto centrado (20 %), su reflejo (20 %) y cinco recortes en conjunto (20 %). La clase con más apoyo determina el estado. Los porcentajes de la interfaz expresan puntuaciones del modelo.
-4. La identificación conserva los pesos del identificador de la entrega anterior. En validación, sustituirlos introducía confusiones entre especies. Los cambios que llegaron a la aplicación afectan la admisión, el tratamiento del fondo, la verificación de la especie y los pesos del modelo de estado.
+- Identificación de 36 tipos de alimentos del catálogo.
+- Clasificación del estado visual.
+- Filtrado de ilustraciones y objetos ajenos al catálogo.
+- Presentación de resultados mediante una interfaz web.
 
-## Datos y resultados
+Los estados visuales considerados son:
 
-El detalle de las comparaciones está en `comprobacion/RESULTADOS.md` y `comprobacion/predicciones.csv`. Las mediciones son internas. Fruits-360 incluye tomas cercanas del mismo ejemplar. El conjunto histórico de estado incluye secuencias similares y hortalizas fuera del catálogo. Se encontraron 637 copias RGB exactas adicionales entre las 5.647 imágenes originales de estado, todas en la carpeta Recién. Los 72 ejemplos generados que contiene `aumento_sintetico` se utilizaron como apoyo para el entrenamiento.
+| Estado | Descripción |
+|---|---|
+| Recién | Apariencia visual saludable. |
+| Leve | Presencia de manchas o deterioro localizado. |
+| Podrido | Presencia de moho o deterioro visual extenso. |
 
-Los estados de la revisión se anotaron por inspección de lo visible. En `comprobacion/reserva_estado_36.csv` se conservan las 108 rutas elegidas, con un máximo de tres fotos por especie. El campo de estado está vacío cuando la foto impide una lectura clara. El archivo `revision_ciega.csv` contiene otra revisión de secuencias de la colección. «Fuera» identifica un objeto o una especie que el sistema debe rechazar. Estas fuentes comparten condiciones de captura con el entrenamiento y permiten medir errores dentro del proyecto.
+El sistema evalúa características visibles y no determina la seguridad alimentaria del producto.
 
-## Reproducir
+## 2. Tecnologías utilizadas
 
-Con el entorno de la aplicación activado, ejecuta desde la carpeta principal:
+| Tecnología | Aplicación |
+|---|---|
+| Python | Lenguaje principal |
+| TensorFlow | Redes neuronales |
+| Keras | Construcción y gestión de modelos |
+| MobileNetV2 | Extracción de características |
+| Scikit-learn | Regresión logística |
+| SciPy | Optimización del modelo de estado |
+| NumPy | Operaciones matriciales |
+| OpenCV | Procesamiento de imágenes |
+| Pillow | Manipulación de fotografías |
+| Flask | Servidor web |
+| TensorFlow Lite | Inferencia ligera |
+| HTML, CSS y JavaScript | Interfaz de usuario |
 
-```bat
-python evaluar_conjunto.py comprobacion/reserva_estado_36.csv
-python evaluar_conjunto.py comprobacion/revision_ciega.csv
-python evaluar_identificacion.py
+## 3. Flujo de funcionamiento
+
+```mermaid
+flowchart TD
+    A[Fotografía del usuario] --> B[Servidor Flask]
+    B --> C[Preprocesamiento]
+    C --> D[Filtro de textura]
+    D --> E[Identificación mediante MobileNetV2]
+    E --> F{Verificación del catálogo}
+    F -->|Admitida| G[Modelo de estado visual]
+    F -->|Rechazada| H[Aviso al usuario]
+    G --> I[Presentación de resultados]
 ```
 
-La primera orden cuenta los aciertos de tipo y estado en la misma foto, los rechazos y las confusiones de estado. Para una colección nueva, prepara un CSV con las columnas `archivo,fruta,estado` y pasa su directorio con `--raiz`. Cada fila debe representar una foto. Registrar el ejemplar, el dispositivo y la sesión de captura ayuda a reservar una prueba externa independiente.
+El sistema carga los modelos previamente entrenados y realiza inferencia sobre las imágenes recibidas.
 
-`reajustar_estado.py` reproduce el entrenamiento de la cabeza de tres clases a partir de las características, etiquetas y pesos guardados en `datos_ajuste_estado.npz`. Escribe `estado_reajustado.keras` en una copia. El manifiesto de origen se encuentra en `comprobacion/entrenamiento_estado.csv`. La columna «estado_inicial» guarda la lectura previa a la reasignación de fotogramas casi idénticos a ejemplos revisados. El archivo NPZ conserva las etiquetas de entrenamiento efectivas de cada vista.
+No necesita volver a entrenar los modelos cada vez que el usuario realiza una consulta.
 
-`reajustar_textura.py` reproduce el clasificador de foto o gráfico a partir de `muestras_textura.npz` y escribe una copia. El reajuste de estado usa SciPy. El de textura usa scikit-learn. Los pesos finales vienen incluidos para ejecutar la aplicación.
+## 4. Arquitectura de los modelos
 
-`ENTRENAR_CON_MIS_FRUTAS.cmd` ejecuta el entrenamiento anterior para incorporar carpetas propias y reemplaza el identificador local. `preparar_vercel.py` regenera la variante Lite a partir de los modelos Keras.
+El proyecto emplea transfer learning mediante MobileNetV2, una arquitectura convolucional eficiente para el procesamiento de imágenes.
+
+### Arquitectura del entrenamiento original
+
+| Capa | Función |
+|---|---|
+| Input (100 x 100 x 3) | Recibe imágenes RGB. |
+| MobileNetV2 | Extrae características visuales. |
+| GlobalAveragePooling2D | Resume los mapas de características en un vector de 1280 componentes. |
+| Dense (128, ReLU) | Aprende combinaciones de características. |
+| Dropout (0.3) | Reduce el sobreajuste durante el entrenamiento. |
+| Dense (Softmax) | Produce puntuaciones para las clases. |
+
+MobileNetV2 utiliza pesos preentrenados en ImageNet. Durante el entrenamiento original se congelan sus pesos y se entrenan las capas clasificadoras.
+
+### Identificación
+
+El modelo de identificación utiliza características relacionadas con la forma, textura y apariencia de los alimentos.
+
+La versión actual conserva los pesos del identificador de la entrega anterior y admite un catálogo de 36 tipos.
+
+### Estado visual
+
+Un segundo modelo analiza la apariencia de la fruta admitida y determina una de las tres categorías visuales.
+
+Su cabeza clasificadora fue reajustada mediante optimización numérica con SciPy.
+
+Para reducir la dependencia del encuadre, el sistema combina distintas vistas de la imagen.
+
+## 5. Scikit-learn y regresión logística
+
+La regresión logística es un algoritmo de aprendizaje supervisado utilizado para resolver problemas de clasificación.
+
+### Entrenamiento ampliado
+
+Archivo: `entrenar_ampliado.py`
+
+El procedimiento consiste en:
+
+1. Cargar el modelo MobileNetV2 entrenado.
+2. Extraer las características de las imágenes.
+3. Obtener vectores de 1280 componentes.
+4. Entrenar un clasificador LogisticRegression.
+5. Transferir sus coeficientes y sesgos a una capa Dense con activación Softmax.
+6. Evaluar y guardar el modelo resultante.
+
+Este script representa una alternativa de entrenamiento. Su ejecución reemplaza el identificador local y no debe confundirse con la inferencia de la versión distribuida.
+
+### Filtro de textura
+
+Archivo: `reajustar_textura.py`
+
+Utiliza:
+
+- StandardScaler para estandarizar características.
+- LogisticRegression para distinguir fotografías de ilustraciones.
+- NumPy para almacenar los coeficientes aprendidos.
+
+Este filtro complementa el proceso de admisión de imágenes.
+
+### Reajuste del estado visual
+
+Archivo: `reajustar_estado.py`
+
+El reajuste de estado utiliza SciPy y el método de optimización L-BFGS-B.
+
+Se minimiza una función de pérdida basada en entropía cruzada ponderada y regularización.
+
+Por tanto, el reajuste de estado no se realiza mediante scikit-learn.
+
+## 6. Configuración del entrenamiento original
+
+| Parámetro | Identificación | Estado visual |
+|---|---:|---:|
+| Tamaño de imagen | 100 x 100 | 100 x 100 |
+| Batch size | 8 | 8 |
+| Máximo de épocas | 5 | 8 |
+| Optimizador | Adam | Adam |
+| Learning rate inicial | 0.001 | 0.001 |
+| Validación | 20 % | 20 % |
+| Función de pérdida | Categorical crossentropy | Categorical crossentropy |
+
+Se utilizan EarlyStopping y ReduceLROnPlateau para controlar el entrenamiento.
+
+Los parámetros anteriores corresponden a los scripts originales, no a todos los reajustes posteriores.
+
+## 7. Estructura del repositorio
+
+### Aplicación principal
+
+| Archivo | Función |
+|---|---|
+| `app.py` | Servidor Flask y recepción de imágenes. |
+| `fruitscan.py` | Carga de modelos e inferencia. |
+| `analisis_visual.py` | Procesamiento y análisis visual. |
+| `admision.py` | Verificación de entradas. |
+| `forma_color.py` | Análisis complementario de apariencia. |
+| `textura_foto.py` | Características de textura. |
+
+### Entrenamiento
+
+| Archivo | Función |
+|---|---|
+| `train.py` | Entrenamiento original de identificación. |
+| `train_estado.py` | Entrenamiento original de estado. |
+| `entrenar_ampliado.py` | Clasificación mediante regresión logística. |
+| `reajustar_estado.py` | Optimización del clasificador de estado. |
+| `reajustar_textura.py` | Entrenamiento del filtro de textura. |
+
+### Modelos y parámetros
+
+- `modelo_identificacion.keras`
+- `modelo_estado.keras`
+- `clases_identificacion.json`
+- `clases_estado.json`
+- `banco_catalogo.npz`
+- `referencias_forma.npz`
+- `textura_foto.npz`
+- `muestras_textura.npz`
+- `datos_ajuste_estado.npz`
+
+### Conjuntos de datos
+
+| Carpeta | Contenido |
+|---|---|
+| `dataset/` | Imágenes para el modelo de estado. |
+| `mis_frutas/` | Imágenes complementarias. |
+| `muestra_fruits360/` | Muestra del conjunto Fruits-360. |
+| `aumento_sintetico/` | Ejemplos sintéticos de apoyo. |
+| `comprobacion/` | Evaluaciones y evidencias experimentales. |
+
+### Interfaz y despliegue
+
+- `templates/`: estructura de la interfaz.
+- `static/`: estilos y recursos.
+- `publicar/`: variante ligera de la aplicación.
+- `fruitscan_lite.py`: inferencia ligera.
+- `preparar_vercel.py`: preparación del despliegue.
+- `vercel.json`: configuración de Vercel.
+
+## 8. Resultados experimentales
+
+Comparación interna entre la versión anterior y la actual.
+
+| Prueba | Anterior | Actual |
+|---|---:|---:|
+| Identificación en Fruits-360 | 925/978 | 925/978 |
+| Variaciones de iluminación y encuadre | 105/144 | 129/144 |
+| Composiciones con fondos de colores | 0/108 | 83/108 |
+| Identificación y estado simultáneos | 61/88 | 72/88 |
+| Estado visual aislado | 65/88 | 76/88 |
+| Rechazo de gráficos y otros objetos | 59/62 | 61/62 |
+| Coincidencia con etiquetas históricas de estado | 266/327 | 194/327 |
+
+La identificación en la muestra de Fruits-360 alcanza aproximadamente 94.58 % de aciertos.
+
+Las métricas corresponden a pruebas internas y no garantizan el mismo rendimiento en fotografías externas independientes.
+
+Los resultados detallados están disponibles en:
+
+- [Resultados experimentales](comprobacion/RESULTADOS.md)
+- [Predicciones](comprobacion/predicciones.csv)
+
+## 9. Instalación y ejecución
+
+### Windows
+
+Requisito: Python 3.12.
+
+Ejecutar:
+
+```bat
+ABRIR_FRUITSCAN.cmd
+```
+
+### Ejecución manual
+
+```bash
+python -m venv .venv
+```
+
+Activar el entorno virtual e instalar las dependencias:
+
+```bash
+pip install -r requirements.txt
+```
+
+Iniciar el servidor:
+
+```bash
+python app.py
+```
+
+Abrir en el navegador la dirección indicada por Flask.
+
+### Dependencias adicionales de entrenamiento
+
+```bash
+pip install scikit-learn scipy
+```
+
+## 10. Reproducción de evaluaciones
+
+```bash
+python evaluar_identificacion.py
+python evaluar_conjunto.py comprobacion/reserva_estado_36.csv
+python evaluar_conjunto.py comprobacion/revision_ciega.csv
+```
+
+Los scripts de reajuste pueden ejecutarse mediante:
+
+```bash
+python reajustar_estado.py
+python reajustar_textura.py
+```
+
+El entrenamiento original de identificación requiere disponer del conjunto Fruits-360 con sus carpetas Training y Test.
+
+Los scripts de entrenamiento pueden generar o reemplazar modelos. Se recomienda ejecutarlos sobre una copia del proyecto.
+
+## 11. Limitaciones
+
+- Sensibilidad a condiciones de iluminación y encuadre.
+- Posibles confusiones entre alimentos visualmente similares.
+- Clasificación limitada a las especies del catálogo.
+- Dificultad para distinguir deterioro leve.
+- Necesidad de validación con fotografías externas independientes.
+- Diferencias entre las etiquetas históricas y las revisiones visuales.
+
+## 12. Trabajo futuro
+
+- Ampliación y balanceo de los conjuntos de datos.
+- Evaluación con fotografías independientes.
+- Mejora del reconocimiento de objetos fuera del catálogo.
+- Optimización de los modelos para dispositivos móviles.
+- Mejora de la clasificación del deterioro visual.
+
+---
+
+**FruitScan AI | Ingeniería Física - UNI**
+
+Proyecto académico de visión artificial y aprendizaje automático.
