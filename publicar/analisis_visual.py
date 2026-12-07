@@ -186,12 +186,18 @@ def rescatar_foto(imagen, objeto, predecir, clases, extraer):
     promedio = probabilidades.mean(axis=0)
     indice = int(promedio.argmax())
     nombre = next((n for n, i in clases.items() if i == indice), None)
+    nombres = {i: n for n, i in clases.items()}
+    top = [(nombres.get(int(i), str(i)), round(float(promedio[i]) * 100, 2))
+           for i in np.argsort(promedio)[-3:][::-1]]
+    print("FRUITSCAN DIAG top3:", top, flush=True)
     if not nombre or nombre == "Sin fruta" or len(promedio) < 2:
         return None
     rival = float(np.max(np.delete(promedio, indice)))
+    print("FRUITSCAN DIAG margen:", round(float(promedio[indice] - rival), 3), flush=True)
     if promedio[indice] < .55 or promedio[indice] - rival < .15:
         return None
     acuerdo = (probabilidades.argmax(axis=1) == indice) & (probabilidades[:, indice] >= .50)
+    print("FRUITSCAN DIAG acuerdo:", acuerdo.tolist(), flush=True)
     if np.count_nonzero(acuerdo) < 2:
         return None
 
@@ -209,6 +215,7 @@ def rescatar_foto(imagen, objeto, predecir, clases, extraer):
         & (apoyo >= similitudes.max(axis=1) - .18)
         & (apoyo >= ajeno + .02)
     )
+    print("FRUITSCAN DIAG referencias:", apoyo.tolist(), "negativos:", ajeno.tolist(), "evidencia:", evidencia.tolist(), flush=True)
     if np.count_nonzero(acuerdo & evidencia) < 2:
         return None
     return dict(fruta=nombre, confianza_fruta=round(float(promedio[indice])*100, 2))
@@ -216,11 +223,13 @@ def rescatar_foto(imagen, objeto, predecir, clases, extraer):
 
 def admitir(imagen, predecir_fruta, frutas, extraer):
     if aspecto_grafico(imagen):
+        print("FRUITSCAN DIAG rechazo por textura", flush=True)
         return aviso("Esta imagen parece un dibujo, un logotipo o un gráfico. Sube una fotografía real de la fruta.")
     vistas = vistas_base(imagen)
     if not vistas:
         return aviso("La imagen no contiene suficiente información visual.")
     fruta, confianza = identificar(imagen, vistas, predecir_fruta, frutas)
+    print("FRUITSCAN DIAG identificacion inicial:", fruta, confianza, flush=True)
     if fruta == "Sin fruta":
         return aviso("No se reconoce una fruta del catálogo en esta foto.")
     objeto = centrar_objeto(imagen)
