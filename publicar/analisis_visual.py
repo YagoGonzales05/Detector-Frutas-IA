@@ -221,6 +221,34 @@ def rescatar_foto(imagen, objeto, predecir, clases, extraer):
     return dict(fruta=nombre, confianza_fruta=round(float(promedio[indice])*100, 2))
 
 
+def validar_prediccion_fuerte(vistas, predecir, clases, extraer):
+    """Prioriza la predicción de las mismas vistas usadas por el identificador."""
+    pred = puntajes(predecir, vistas)
+    media = pred.mean(axis=0)
+    indice = int(media.argmax())
+    nombre = next((n for n, i in clases.items() if i == indice), None)
+    if len(media) < 2 or not nombre or nombre == "Sin fruta":
+        return None, False
+    margen = float(media[indice] - np.max(np.delete(media, indice)))
+    if not (np.all(pred.argmax(axis=1) == indice)
+            and np.all(pred[:, indice] >= .85)
+            and media[indice] >= .90 and margen >= .35):
+        return None, False
+    centro, referencias, etiquetas, negativos = banco()
+    x = np.stack([np.asarray(extraer(v)).reshape(-1) for v in vistas]) - centro
+    x /= np.maximum(np.linalg.norm(x, axis=1, keepdims=True), 1e-8)
+    similitudes = x @ referencias.T
+    misma = similitudes[:, etiquetas == indice]
+    if misma.shape[1] == 0:
+        return None, True
+    apoyo = misma.max(axis=1)
+    ajeno = (x @ negativos.T).max(axis=1)
+    evidencia = (apoyo >= .32) & (apoyo >= ajeno + .02)
+    if np.any(evidencia):
+        return dict(fruta=nombre, confianza_fruta=round(float(media[indice])*100, 2)), True
+    return None, True
+
+
 def admitir(imagen, predecir_fruta, frutas, extraer):
     if aspecto_grafico(imagen):
         print("FRUITSCAN DIAG rechazo por textura", flush=True)
@@ -232,6 +260,13 @@ def admitir(imagen, predecir_fruta, frutas, extraer):
     print("FRUITSCAN DIAG identificacion inicial:", fruta, confianza, flush=True)
     if fruta == "Sin fruta":
         return aviso("No se reconoce una fruta del catálogo en esta foto.")
+    fuerte, proteger = validar_prediccion_fuerte(vistas, predecir_fruta, frutas, extraer)
+    if fuerte is not None:
+        print("FRUITSCAN DIAG prioridad inicial:", fuerte, flush=True)
+        return fuerte
+    if proteger:
+        print("FRUITSCAN DIAG prediccion fuerte sin apoyo suficiente", flush=True)
+        return aviso("No se reconoce una fruta del catálogo en esta foto. Consulta el catálogo o prueba otra fotografía.")
     objeto = centrar_objeto(imagen)
     base = np.asarray(extraer(entrada(imagen))).reshape(-1)
     vectores = [base]
@@ -268,7 +303,9 @@ def admitir(imagen, predecir_fruta, frutas, extraer):
     # ni la evidencia del catálogo. Los umbrales deben validarse con fotos nuevas.
     recuperada = rescatar_foto(imagen, objeto, predecir_fruta, frutas, extraer)
     if recuperada is not None:
-        return recuperada
+        if not (fruta and confianza is not None and confianza >= 90
+                and recuperada["fruta"] != fruta):
+            return recuperada
 
     return aviso("No se reconoce una fruta del catálogo en esta foto. Consulta el catálogo o prueba otra fotografía.")
 
