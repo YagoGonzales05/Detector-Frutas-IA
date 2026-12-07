@@ -1,6 +1,6 @@
 """Preparación y decisión compartidas por Keras y Lite."""
 import numpy as np
-from admision import aspecto_grafico, compatible, consenso_catalogo
+from admision import aspecto_grafico, banco, compatible, consenso_catalogo
 from forma_color import contrastar
 from PIL import Image, ImageDraw, ImageFilter, ImageOps, UnidentifiedImageError
 
@@ -176,10 +176,51 @@ def aviso(mensaje):
     return dict(aviso=mensaje, fruta=None, estado=None, confianza_fruta=None, confianza_estado=None)
 
 
+def rescatar_foto(imagen, objeto, predecir, clases, extraer):
+    """Admite una foto externa solo con acuerdo del modelo y apoyo del catálogo."""
+    vistas = [entrada(imagen)]
+    if objeto is not imagen:
+        vistas.append(entrada(objeto))
+    vistas.append(entrada(ImageOps.mirror(objeto)))
+    probabilidades = puntajes(predecir, vistas)
+    promedio = probabilidades.mean(axis=0)
+    indice = int(promedio.argmax())
+    nombre = next((n for n, i in clases.items() if i == indice), None)
+    if not nombre or nombre == "Sin fruta" or len(promedio) < 2:
+        return None
+    rival = float(np.max(np.delete(promedio, indice)))
+    if promedio[indice] < .55 or promedio[indice] - rival < .15:
+        return None
+    acuerdo = (probabilidades.argmax(axis=1) == indice) & (probabilidades[:, indice] >= .50)
+    if np.count_nonzero(acuerdo) < 2:
+        return None
+
+    centro, referencias, etiquetas, negativos = banco()
+    x = np.stack([np.asarray(extraer(v)).reshape(-1) for v in vistas]) - centro
+    x /= np.maximum(np.linalg.norm(x, axis=1, keepdims=True), 1e-8)
+    similitudes = x @ referencias.T
+    misma = similitudes[:, etiquetas == indice]
+    if misma.shape[1] == 0:
+        return None
+    apoyo = misma.max(axis=1)
+    ajeno = (x @ negativos.T).max(axis=1)
+    evidencia = (
+        (apoyo >= .32)
+        & (apoyo >= similitudes.max(axis=1) - .18)
+        & (apoyo >= ajeno + .02)
+    )
+    if np.count_nonzero(acuerdo & evidencia) < 2:
+        return None
+    return dict(fruta=nombre, confianza_fruta=round(float(promedio[indice])*100, 2))
+
+
 def admitir(imagen, predecir_fruta, frutas, extraer):
     if aspecto_grafico(imagen):
         return aviso("Esta imagen parece un dibujo, un logotipo o un gráfico. Sube una fotografía real de la fruta.")
-    fruta, confianza = identificar(imagen, vistas_base(imagen), predecir_fruta, frutas)
+    vistas = vistas_base(imagen)
+    if not vistas:
+        return aviso("La imagen no contiene suficiente información visual.")
+    fruta, confianza = identificar(imagen, vistas, predecir_fruta, frutas)
     if fruta == "Sin fruta":
         return aviso("No se reconoce una fruta del catálogo en esta foto.")
     objeto = centrar_objeto(imagen)
@@ -213,6 +254,12 @@ def admitir(imagen, predecir_fruta, frutas, extraer):
             rasgos = [np.asarray(extraer(v)).reshape(-1) for v in locales]
             if compatible(rasgos, indice):
                 return dict(fruta=fruta, confianza_fruta=confianza)
+
+    # Segunda oportunidad para fotos externas: no se omite el filtro de gráficos
+    # ni la evidencia del catálogo. Los umbrales deben validarse con fotos nuevas.
+    recuperada = rescatar_foto(imagen, objeto, predecir_fruta, frutas, extraer)
+    if recuperada is not None:
+        return recuperada
 
     return aviso("No se reconoce una fruta del catálogo en esta foto. Consulta el catálogo o prueba otra fotografía.")
 
