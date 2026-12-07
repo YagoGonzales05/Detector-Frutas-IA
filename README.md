@@ -5,7 +5,7 @@ Sistema de visión artificial para la identificación de frutas y la clasificaci
 
 **Universidad Nacional de Ingeniería**  
 Facultad de Ciencias | Ingeniería Física  
-Proyecto del curso de Python para Ingeniería Física
+Proyecto del curso de Introducción a Python para Ingeniería Física
 
 ## 1. Descripción del proyecto
 
