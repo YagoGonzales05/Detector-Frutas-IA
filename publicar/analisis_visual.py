@@ -213,7 +213,8 @@ def admitir(imagen, predecir_fruta, frutas, extraer):
             rasgos = [np.asarray(extraer(v)).reshape(-1) for v in locales]
             if compatible(rasgos, indice):
                 return dict(fruta=fruta, confianza_fruta=confianza)
-          return aviso("No se reconoce una fruta del catálogo en esta foto. Consulta el catálogo o prueba otra fotografía.")
+
+    return aviso("No se reconoce una fruta del catálogo en esta foto. Consulta el catálogo o prueba otra fotografía.")
 
 
 def evaluar(archivo, predecir_fruta, frutas, predecir_estado, estados, extraer):
