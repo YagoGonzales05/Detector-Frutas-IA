@@ -212,12 +212,7 @@ def admitir(imagen, predecir_fruta, frutas, extraer):
         if np.all(probabilidades[:, indice] >= .90):
             rasgos = [np.asarray(extraer(v)).reshape(-1) for v in locales]
             if compatible(rasgos, indice):
-                return dict(fruta=fruta, confianza_fruta=confianza)
-       return aviso(
-        f"Diagnóstico: candidato={fruta}, "
-        f"puntaje={confianza}%. "
-        "La imagen no superó la admisión."
-    )
+                    return aviso("No se reconoce una fruta del catálogo en esta foto. Consulta el catálogo o prueba otra fotografía.")
 
 
 def evaluar(archivo, predecir_fruta, frutas, predecir_estado, estados, extraer):
